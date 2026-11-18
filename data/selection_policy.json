@@ -1,0 +1,16 @@
+{
+  "candidate_bank": "translations_es.json; source IDs only; no generated incidents",
+  "selection": "shortest eligible verified source texts, numeric source ID as tie breaker, 80/class",
+  "source_length_chars": [
+    16,
+    500
+  ],
+  "source_human_labels_used_for_sampling": true,
+  "source_original_splits_preserved": false,
+  "project_split": "grouped resampling of this source; not the publisher's benchmark",
+  "similarity_threshold": 0.88,
+  "similarity_length_ratio_min": 0.85,
+  "extra_semantic_families": "semantic_family() in scripts/build_dataset.py",
+  "seed": 20261118,
+  "not_population_representative": true
+}

@@ -1,0 +1,26 @@
+{
+  "rows": 2229,
+  "source_ids_unique": 2229,
+  "verbatim_unique": 1484,
+  "normalized_unique": 1378,
+  "rows_by_source_category": {
+    "Active Directory": 133,
+    "Computer-Services": 106,
+    "EOL": 103,
+    "Fileservice": 684,
+    "O365": 219,
+    "Software": 222,
+    "Support general": 762
+  },
+  "normalized_unique_by_source_category": {
+    "Active Directory": 123,
+    "Computer-Services": 106,
+    "EOL": 2,
+    "Fileservice": 297,
+    "O365": 205,
+    "Software": 179,
+    "Support general": 472
+  },
+  "normalizations_with_conflicting_source_labels": 6,
+  "interpretation": "Automatic source audit; no language or class labels inferred by a model."
+}

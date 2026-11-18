@@ -1,0 +1,7 @@
+# Preserve the exact bytes used by the dataset's integrity checks on all platforms.
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.md text eol=lf

@@ -1,0 +1,20 @@
+{
+  "152": "La renovación no especifica servicio ni incidencia.",
+  "1412": "Eliminar el sistema no especifica objeto ni servicio.",
+  "1765": "Dispositivos nuevos sin solicitud técnica identificable.",
+  "1241": "Solo identificadores de usuario y ubicación tras la anonimización.",
+  "1441": "Texto destruido por marcadores; no se puede traducir con fidelidad.",
+  "1406": "Marcador oculta el objeto de la comprobación.",
+  "1119": "Ubicación y formación sin incidencia interpretable.",
+  "1309": "Identificadores sin descripción interpretable.",
+  "1137": "Los marcadores ocultan qué elementos faltan.",
+  "1262": "El recurso de inicio de sesión está oculto.",
+  "4980": "Dirección y persona sin recurso identificable.",
+  "1146": "El nombre del programa está completamente oculto.",
+  "1157": "El objeto de la instalación está oculto.",
+  "1364": "Solicitud ininterpretable después de anonimizar.",
+  "908": "Acceder a Neoagro no describe la petición o el fallo.",
+  "3972": "El nombre del componente está fragmentado por la anonimización.",
+  "828": "Un certificado y una persona sin solicitud identificable.",
+  "894": "El recurso de acceso queda oculto por un nombre."
+}

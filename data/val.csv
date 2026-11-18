@@ -1,0 +1,41 @@
+id,texto,split,etiqueta_humana,etiqueta_profesor,logits_profesor,probabilidades_profesor,origen,source_id,grupo_duplicados,estado_revision
+ZEN-593,Trabajos posteriores a [TICKET ID] - Acceso a archivos,val,B,,,,real_adaptado_es,593,G-adef99a7fc11,pendiente_revision_equipo
+ZEN-606,Crear buzón compartido,val,C,,,,real_adaptado_es,606,G-04fb86b8d331,pendiente_revision_equipo
+ZEN-632,Solicitud de dirección de correo compartida,val,C,,,,real_adaptado_es,632,G-77a2ea116f6a,pendiente_revision_equipo
+ZEN-633,Nuevo registro de Okta,val,D,,,,real_adaptado_es,633,G-b0e2bec0ca8b,pendiente_revision_equipo
+ZEN-678,Bloquear correo de [NAME],val,C,,,,real_adaptado_es,678,G-2d5e92f727c9,pendiente_revision_equipo
+ZEN-727,Reconfigurar [LOCATION] en un teléfono nuevo,val,D,,,,real_adaptado_es,727,G-bc8757b9f3b9,pendiente_revision_equipo
+ZEN-778,[NAME] efectos de Citrix y unidad J en LT,val,D,,,,real_adaptado_es,778,G-0ca2e79c94f8,pendiente_revision_equipo
+ZEN-883,Rendimiento irregular de Skype,val,C,,,,real_adaptado_es,883,G-be1c7f0396a3,pendiente_revision_equipo
+ZEN-926,No puedo acceder a los archivos,val,B,,,,real_adaptado_es,926,G-a17c5219d4d4,pendiente_revision_equipo
+ZEN-932,Solicitud de acceso a recurso compartido de archivos,val,B,,,,real_adaptado_es,932,G-6fd2141a3f1b,pendiente_revision_equipo
+ZEN-949,Instalación y permiso para utilizar SID,val,D,,,,real_adaptado_es,949,G-13d5ba4c3a79,pendiente_revision_equipo
+ZEN-1026,El calendario de Outlook no se puede ver,val,C,,,,real_adaptado_es,1026,G-cab03bcc2399,pendiente_revision_equipo
+ZEN-1030,Permiso para unidad R,val,B,,,,real_adaptado_es,1030,G-3e0646b8a1c1,pendiente_revision_equipo
+ZEN-1045,Faltan credenciales de Citrix,val,D,,,,real_adaptado_es,1045,G-7a11ced28fac,pendiente_revision_equipo
+ZEN-1077,NO FUNCIONA CORREO ELECTRONICO,val,C,,,,real_adaptado_es,1077,G-3001799a51b9,pendiente_revision_equipo
+ZEN-1080,Problemas con Outlook,val,C,,,,real_adaptado_es,1080,G-53a410c9ac8a,pendiente_revision_equipo
+ZEN-1161,Fallos muy frecuentes del navegador Google Chrome,val,D,,,,real_adaptado_es,1161,G-793a515364c8,pendiente_revision_equipo
+ZEN-1192,Instalación de Contaction,val,D,,,,real_adaptado_es,1192,G-a59c2b9fe987,pendiente_revision_equipo
+ZEN-1231,Inicio de sesión de Marker DB Citrix DotNet,val,D,,,,real_adaptado_es,1231,G-805c84dad623,pendiente_revision_equipo
+ZEN-1247,Faltan correos en Outlook,val,C,,,,real_adaptado_es,1247,G-709317c56c6a,pendiente_revision_equipo
+ZEN-1254,Error de conexión a unidad J a través de Citrix,val,B,,,,real_adaptado_es,1254,G-82989d316abc,pendiente_revision_equipo
+ZEN-1266,Instalación de Visio,val,C,,,,real_adaptado_es,1266,G-e385d5bc417c,pendiente_revision_equipo
+ZEN-1407,Cierre de una cuenta de correo electrónico,val,C,,,,real_adaptado_es,1407,G-d3854d50336e,pendiente_revision_equipo
+ZEN-1413,Eliminar portátil de AD,val,A,,,,real_adaptado_es,1413,G-54998f9332cc,pendiente_revision_equipo
+ZEN-1417,Falta [LOCATION] GPO para [LOCATION]/[ADDRESS],val,A,,,,real_adaptado_es,1417,G-e60f4f4b3282,pendiente_revision_equipo
+ZEN-1430,[TICKET ID] Configurar cuenta de Windows y servicios adicionales para [NAME] ([COMPANY]; [LOCATION]) (ID de solicitud [TICKET ID]),val,A,,,,real_adaptado_es,1430,G-46842f0d6685,pendiente_revision_equipo
+ZEN-1445,Urgente: crear cuenta de AD para [NAME],val,A,,,,real_adaptado_es,1445,G-3991f1db1442,pendiente_revision_equipo
+ZEN-1591,Acceso a carpeta pública,val,B,,,,real_adaptado_es,1591,G-46a06bed819a,pendiente_revision_equipo
+ZEN-2549,Añadir usuario [COMPANY]up/[USERNAME] para soporte de Leasy,val,A,,,,real_adaptado_es,2549,G-e449baa17062,pendiente_revision_equipo
+ZEN-3576,Cambio del buzón de mensajes de alertas de Nexthink,val,A,,,,real_adaptado_es,3576,G-6456ce2e12e8,pendiente_revision_equipo
+ZEN-3638,Delegación de grupo - [SERVER]-LIMS,val,B,,,,real_adaptado_es,3638,G-38f86c05f060,pendiente_revision_equipo
+ZEN-5984,"Cancelación de usuario y accesos de [NAME]. Por favor, cancelar el usuario de [NAME] y crear el alias de correo para [NAME] (se adjunta autorización). ¡Gracias!",val,A,,,,real_adaptado_es,5984,G-86afd11aba45,pendiente_revision_equipo
+ZEN-6042,Instalacion de carpeta J en Red,val,B,,,,real_adaptado_es,6042,G-63152dfb25eb,pendiente_revision_equipo
+ZEN-6341,Creación de un nuevo grupo de distribución en [LOCATION],val,A,,,,real_adaptado_es,6341,G-a6113f22af4a,pendiente_revision_equipo
+ZEN-6576,"Configurar acceso para usar el grupo kes all users. Por favor, configurar para el buzón [EMAIL] el derecho a usar el grupo de distribución de correo all users de [COMPANY]. Remitir el ticket a BEAS. La solicitud está aprobada. [NAME]",val,A,,,,real_adaptado_es,6576,G-ae3adee64e77,pendiente_revision_equipo
+ZEN-9554,Se necesitan privilegios de RDP,val,A,,,,real_adaptado_es,9554,G-dfacb7c2432e,pendiente_revision_equipo
+ZEN-10095,Citrix Receiver tarda mucho en abrirse,val,D,,,,real_adaptado_es,10095,G-b8c37fa94b32,pendiente_revision_equipo
+ZEN-11092,"Fallo al conectar con las unidades J:, U: y X:",val,B,,,,real_adaptado_es,11092,G-2e2d00664ee0,pendiente_revision_equipo
+ZEN-11403,La sincronización de SharePoint no funciona,val,D,,,,real_adaptado_es,11403,G-229d2f4dc24a,pendiente_revision_equipo
+ZEN-11562,Solicito copia de respaldo del archivo,val,B,,,,real_adaptado_es,11562,G-d14cfc69f86c,pendiente_revision_equipo

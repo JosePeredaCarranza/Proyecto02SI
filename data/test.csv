@@ -1,0 +1,81 @@
+id,texto,split,etiqueta_humana,etiqueta_profesor,logits_profesor,probabilidades_profesor,origen,source_id,grupo_duplicados,estado_revision
+ZEN-191,Complemento de banco,test,D,,,,real_adaptado_es,191,G-d7c65cbd2119,pendiente_revision_equipo
+ZEN-229,Crear carpeta dentro de J: Administración R&D,test,B,,,,real_adaptado_es,229,G-1f44d18fcd2b,pendiente_revision_equipo
+ZEN-249,Power BI no proporciona mis informes,test,C,,,,real_adaptado_es,249,G-148267967411,pendiente_revision_equipo
+ZEN-341,Mensaje al querer abrir outlook,test,C,,,,real_adaptado_es,341,G-b310757d7007,pendiente_revision_equipo
+ZEN-585,"Por favor, crear buzón compartido.",test,C,,,,real_adaptado_es,585,G-c31cab828b8a,pendiente_revision_equipo
+ZEN-586,Acceso al buzón compartido,test,C,,,,real_adaptado_es,586,G-8a95c4fe7cc5,pendiente_revision_equipo
+ZEN-647,Acceso al correo del equipo en Outlook,test,C,,,,real_adaptado_es,647,G-5f81976b4da6,pendiente_revision_equipo
+ZEN-653,Acceso a buzón compartido,test,C,,,,real_adaptado_es,653,G-8a95c4fe7cc5,pendiente_revision_equipo
+ZEN-762,Solicitar acceso al correo de [NAME],test,C,,,,real_adaptado_es,762,G-a045a69cff4b,pendiente_revision_equipo
+ZEN-796,Los usuarios no reciben los correos de [NAME],test,C,,,,real_adaptado_es,796,G-5701729afcab,pendiente_revision_equipo
+ZEN-850,Instalación de software,test,D,,,,real_adaptado_es,850,G-064636d0cf9b,pendiente_revision_equipo
+ZEN-874,Aprobación para acceder al buzón de [NAME],test,C,,,,real_adaptado_es,874,G-c70b9fbe66f5,pendiente_revision_equipo
+ZEN-875,Lista de correo sever,test,C,,,,real_adaptado_es,875,G-a6949116d27f,pendiente_revision_equipo
+ZEN-881,FALLO al desbloquear BitLocker,test,D,,,,real_adaptado_es,881,G-64145b6afe96,pendiente_revision_equipo
+ZEN-906,Configuración del sistema,test,D,,,,real_adaptado_es,906,G-6a2a13bc5e5d,pendiente_revision_equipo
+ZEN-923,Error con enlace de formación de cumplimiento,test,D,,,,real_adaptado_es,923,G-d56d966e46c8,pendiente_revision_equipo
+ZEN-925,Configuración del software Top Ronda 3,test,D,,,,real_adaptado_es,925,G-1790d3bf2868,pendiente_revision_equipo
+ZEN-951,No se reciben correos externos,test,D,,,,real_adaptado_es,951,G-e4242d71b1a1,pendiente_revision_equipo
+ZEN-954,"Por favor, darme permiso para eliminar archivos en la unidad J, INS-ZR, para poder agregar consultas en Access",test,B,,,,real_adaptado_es,954,G-05d6791d7c65,pendiente_revision_equipo
+ZEN-986,Incorporación de personas,test,A,,,,real_adaptado_es,986,G-6da58e3a5d12,pendiente_revision_equipo
+ZEN-987,INSTALAR ACTUALIZACIÓN DE SICALC,test,D,,,,real_adaptado_es,987,G-01842449b086,pendiente_revision_equipo
+ZEN-990,instalacion de onedrive,test,C,,,,real_adaptado_es,990,G-a3fdd73af7a1,pendiente_revision_equipo
+ZEN-1007,archivos pdf pasan a wordpad y no se pueden leer,test,D,,,,real_adaptado_es,1007,G-cccc53d8bace,pendiente_revision_equipo
+ZEN-1017,Abrir carpeta de archivos de Google Drive,test,D,,,,real_adaptado_es,1017,G-6334592bad3f,pendiente_revision_equipo
+ZEN-1025,Desactivar dirección de correo: [EMAIL],test,A,,,,real_adaptado_es,1025,G-0dbbe3b226a4,pendiente_revision_equipo
+ZEN-1058,Habilitación de carpeta,test,B,,,,real_adaptado_es,1058,G-cf5fc5912277,pendiente_revision_equipo
+ZEN-1069,Instalación de software para registro horario electrónico,test,D,,,,real_adaptado_es,1069,G-7e5db029bb94,pendiente_revision_equipo
+ZEN-1071,Acceso a unidad R para integrante del equipo,test,B,,,,real_adaptado_es,1071,G-02e3525e6903,pendiente_revision_equipo
+ZEN-1073,Actualización de SICALC,test,D,,,,real_adaptado_es,1073,G-9ba25690e5f7,pendiente_revision_equipo
+ZEN-1094,Habilitar mi acceso,test,A,,,,real_adaptado_es,1094,G-57f699348453,pendiente_revision_equipo
+ZEN-1100,Instalar programa BarTender,test,D,,,,real_adaptado_es,1100,G-95810c5edb05,pendiente_revision_equipo
+ZEN-1201,Aviso de bloqueo de BitLocker - [NAME],test,D,,,,real_adaptado_es,1201,G-6301df08c2c9,pendiente_revision_equipo
+ZEN-1234,Reinstalación de R y RStudio,test,D,,,,real_adaptado_es,1234,G-b090c4645c1d,pendiente_revision_equipo
+ZEN-1263,Acceso a carpeta de Marketing,test,B,,,,real_adaptado_es,1263,G-8e1bd60a0212,pendiente_revision_equipo
+ZEN-1265,Cancelación de usuario y accesos de [NAME],test,A,,,,real_adaptado_es,1265,G-32a7d09abfac,pendiente_revision_equipo
+ZEN-1274,Necesito tener instalado Extech RHT10 Software,test,D,,,,real_adaptado_es,1274,G-7264da7c2208,pendiente_revision_equipo
+ZEN-1312,RE: Aplicación Field Book,test,D,,,,real_adaptado_es,1312,G-ec788af77181,pendiente_revision_equipo
+ZEN-1314,Nuevo usuario - [NAME],test,A,,,,real_adaptado_es,1314,G-c69e47b80f1a,pendiente_revision_equipo
+ZEN-1336,No es posible iniciar sesión en Skype,test,C,,,,real_adaptado_es,1336,G-ea0c017c61b2,pendiente_revision_equipo
+ZEN-1347,Skype no inicia sesión,test,C,,,,real_adaptado_es,1347,G-ea0c017c61b2,pendiente_revision_equipo
+ZEN-1348,No puedo iniciar sesión en Skype,test,C,,,,real_adaptado_es,1348,G-ea0c017c61b2,pendiente_revision_equipo
+ZEN-1356,Skype sin acceso,test,C,,,,real_adaptado_es,1356,G-377f19a265fa,pendiente_revision_equipo
+ZEN-1399,Registrar usuario y comprar equipo - [LOCATION][TICKET ID] - [NAME],test,A,,,,real_adaptado_es,1399,G-117b7b06085e,pendiente_revision_equipo
+ZEN-1402,Acceso a unidad virtual J:,test,B,,,,real_adaptado_es,1402,G-cc92aeeff3ef,pendiente_revision_equipo
+ZEN-1408,Crear grupo de AD para [COMPANY] Scandinavia para myHR,test,A,,,,real_adaptado_es,1408,G-cb6b02927304,pendiente_revision_equipo
+ZEN-1418,Falta un grupo en AD,test,A,,,,real_adaptado_es,1418,G-0bf0aa1b6691,pendiente_revision_equipo
+ZEN-1420,"Por favor, crear nueva OU West",test,A,,,,real_adaptado_es,1420,G-268699bb785f,pendiente_revision_equipo
+ZEN-1423,[TICKET ID] Matrimonio y solicitud de cambio de nombre para: [NAME] ([COMPANY]; [NAME]),test,A,,,,real_adaptado_es,1423,G-5093b681085b,pendiente_revision_equipo
+ZEN-1431,Unidades de red y permisos,test,B,,,,real_adaptado_es,1431,G-a6f44bab1ab0,pendiente_revision_equipo
+ZEN-1436,Crear nuevas OU North_America y South_America,test,A,,,,real_adaptado_es,1436,G-1396693e712d,pendiente_revision_equipo
+ZEN-1440,Pertenencia a grupo de correo,test,C,,,,real_adaptado_es,1440,G-61e6336aa31d,pendiente_revision_equipo
+ZEN-1607,Eliminar usuario [USERNAME],test,A,,,,real_adaptado_es,1607,G-7c4e8e9a8544,pendiente_revision_equipo
+ZEN-1640,Migración de servidor de archivos [LOCATION] (de [SERVER] a [SERVER]),test,B,,,,real_adaptado_es,1640,G-dffbf8c59ddb,pendiente_revision_equipo
+ZEN-1647,Se necesita información de la cuenta,test,A,,,,real_adaptado_es,1647,G-aba8e282db8e,pendiente_revision_equipo
+ZEN-1708,No pude abrir archivos del disco corporativo G (directorio UA),test,B,,,,real_adaptado_es,1708,G-5487cfd434bd,pendiente_revision_equipo
+ZEN-2181,No puedo conectar con la carpeta GROUPS,test,B,,,,real_adaptado_es,2181,G-90e9c657b656,pendiente_revision_equipo
+ZEN-2802,Mal funcionamiento del portátil al eliminar archivos,test,B,,,,real_adaptado_es,2802,G-df5132037e02,pendiente_revision_equipo
+ZEN-2931,[SERVER] unidad R:/,test,B,,,,real_adaptado_es,2931,G-bf783241fc2c,pendiente_revision_equipo
+ZEN-3007,Falta conexión con actualizaciones en el sistema [SERVER],test,D,,,,real_adaptado_es,3007,G-72f45f4e8183,pendiente_revision_equipo
+ZEN-3958,Falta conexión con McAfee en el sistema [SERVER],test,D,,,,real_adaptado_es,3958,G-72f45f4e8183,pendiente_revision_equipo
+ZEN-4140,"Cancelación de usuario y accesos de [NAME]. Por favor, cancelar el usuario de [NAME]. ¡Gracias!",test,A,,,,real_adaptado_es,4140,G-6e04d3bd2dc7,pendiente_revision_equipo
+ZEN-4392,NO CONSIGO ACCESO [LOCATION] COMPROBANTES DE PAGOS,test,B,,,,real_adaptado_es,4392,G-78dbe7753dfa,pendiente_revision_equipo
+ZEN-4434,Instalación de Power BI PRO,test,C,,,,real_adaptado_es,4434,G-65bd59058273,pendiente_revision_equipo
+ZEN-4622,SharePoint no accesible,test,D,,,,real_adaptado_es,4622,G-350deea89229,pendiente_revision_equipo
+ZEN-5226,J:ZR-Muster: restaurar carpetas/archivos,test,B,,,,real_adaptado_es,5226,G-d01ba9551231,pendiente_revision_equipo
+ZEN-5254,Distribuidor de correo [SERVER]-SFO y [SERVER] M. [NAME],test,A,,,,real_adaptado_es,5254,G-9f0da6a1e06e,pendiente_revision_equipo
+ZEN-5332,Actualización del paquete Office,test,C,,,,real_adaptado_es,5332,G-b934a9556f68,pendiente_revision_equipo
+ZEN-5626,Añadir usuario a grupo de AD,test,A,,,,real_adaptado_es,5626,G-36013f1931c0,pendiente_revision_equipo
+ZEN-6258,Acceso a [COMPANY] interno,test,A,,,,real_adaptado_es,6258,G-cdd10bc4d4a2,pendiente_revision_equipo
+ZEN-7480,Acceso a unidades compartidas de Aardevo,test,B,,,,real_adaptado_es,7480,G-4f459cabe123,pendiente_revision_equipo
+ZEN-7962,Acceso a igarage denegado,test,A,,,,real_adaptado_es,7962,G-e7a127b97218,pendiente_revision_equipo
+ZEN-8957,Power BI no consigue publicar,test,C,,,,real_adaptado_es,8957,G-9605ca342b8a,pendiente_revision_equipo
+ZEN-9128,Necesitamos que [NAME] se conecte a la unidad R,test,B,,,,real_adaptado_es,9128,G-43b78e1a51f4,pendiente_revision_equipo
+ZEN-9474,Instalación de Power BI,test,C,,,,real_adaptado_es,9474,G-65bd59058273,pendiente_revision_equipo
+ZEN-10249,SIN ACCESO A [LOCATION] GRUPO J,test,B,,,,real_adaptado_es,10249,G-2fed125574b3,pendiente_revision_equipo
+ZEN-10474,Cambio de un carácter en el nombre principal de usuario,test,A,,,,real_adaptado_es,10474,G-c45b7cb29ef8,pendiente_revision_equipo
+ZEN-10791,Puesta en marcha de Crop Manager - sin acceso interno,test,B,,,,real_adaptado_es,10791,G-01138c3b6fd5,pendiente_revision_equipo
+ZEN-11462,Habilitar accesos a carpeta de Tesorería,test,B,,,,real_adaptado_es,11462,G-ad80575df591,pendiente_revision_equipo
+ZEN-14017,"Crear nuevo DG en [LOCATION] OU. Por favor, crear un nuevo grupo de distribución en el que pueda añadir y eliminar usuarios en AD. Debe llamarse [SERVER] y la dirección de correo debe ser la misma.",test,A,,,,real_adaptado_es,14017,G-2efeed49baeb,pendiente_revision_equipo
+ZEN-14256,Sin acceso al grupo J,test,B,,,,real_adaptado_es,14256,G-5f730232d30d,pendiente_revision_equipo

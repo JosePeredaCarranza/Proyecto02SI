@@ -1,0 +1,37 @@
+{
+  "retrieved_at_utc": "2026-11-18T14:11:08.625243+00:00",
+  "api_url": "https://zenodo.org/api/records/7648117",
+  "record_id": "7648117",
+  "doi": "10.5281/zenodo.7648117",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "name": "X_train.csv",
+      "url": "https://zenodo.org/api/records/7648117/files/X_train.csv/content",
+      "bytes": 215030,
+      "md5": "0a79f0c2f95fcdb407f24b2c0ad7f7d1",
+      "sha256": "789712f97fb472544eeb82d8f5a142ed46e0bf254c6c34ac53a9f1575a9d460e"
+    },
+    {
+      "name": "X_test.csv",
+      "url": "https://zenodo.org/api/records/7648117/files/X_test.csv/content",
+      "bytes": 164490,
+      "md5": "02328c4e09a78a41acb22ce17e6e0312",
+      "sha256": "4b808bc32c57f063960a3a4e7a4a30769c96be8143649aadc86835f4cb9763e5"
+    },
+    {
+      "name": "y_train.csv",
+      "url": "https://zenodo.org/api/records/7648117/files/y_train.csv/content",
+      "bytes": 27838,
+      "md5": "90876921486a26a67bc1976da87305d9",
+      "sha256": "cb851ff4d5e792886504b3040bcc85a5dbf94514d31293eddd6d69fcb7278d53"
+    },
+    {
+      "name": "y_test.csv",
+      "url": "https://zenodo.org/api/records/7648117/files/y_test.csv/content",
+      "bytes": 11131,
+      "md5": "2f054c0e3d8cbbbd76adf30d13a7710a",
+      "sha256": "2b10db5e2f071e649efb3d40dd007ec62bc661f35b4afaf44117a00865760f94"
+    }
+  ]
+}

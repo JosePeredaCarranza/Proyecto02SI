@@ -1,0 +1,62 @@
+{
+  "automatic_checks": "PASS",
+  "source_files_checked_against_publisher": true,
+  "counts": {
+    "train": {
+      "rows": 200,
+      "source_classes": {
+        "A": 50,
+        "B": 50,
+        "C": 50,
+        "D": 50
+      }
+    },
+    "val": {
+      "rows": 40,
+      "source_classes": {
+        "A": 10,
+        "B": 10,
+        "C": 10,
+        "D": 10
+      }
+    },
+    "test": {
+      "rows": 80,
+      "source_classes": {
+        "A": 20,
+        "B": 20,
+        "C": 20,
+        "D": 20
+      }
+    }
+  },
+  "source_ids_unique": 320,
+  "normalized_spanish_texts_unique": 320,
+  "duplicate_ids": 0,
+  "normalized_text_duplicates": 0,
+  "cross_split_duplicate_families": 0,
+  "near_duplicate_pairs_checked": 122,
+  "gold_labels_by_split": {
+    "val": {
+      "A": 10,
+      "B": 10,
+      "C": 10,
+      "D": 10
+    },
+    "test": {
+      "A": 20,
+      "B": 20,
+      "C": 20,
+      "D": 20
+    }
+  },
+  "known_email_or_ipv4_patterns": 0,
+  "teacher_outputs_generated": 0,
+  "team_reviews_completed": [
+    0,
+    0
+  ],
+  "team_review_complete": false,
+  "status": "prepared_for_team_review",
+  "limits": "Heuristic leakage and PII checks are not proof of semantic uniqueness, complete anonymization or translation accuracy."
+}

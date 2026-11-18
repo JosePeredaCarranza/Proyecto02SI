@@ -1,0 +1,88 @@
+{
+  "dataset_version": "1.0.0-prepared",
+  "prepared_at_utc": "2026-11-18T14:37:10.765614+00:00",
+  "responsible": "Equipo",
+  "status": "prepared_for_team_review",
+  "input_texts_and_splits_frozen": true,
+  "team_review_complete": false,
+  "source_doi": "10.5281/zenodo.7648117",
+  "source_license": "CC-BY-4.0",
+  "source_total_rows": 2229,
+  "seed": 20261118,
+  "counts": {
+    "train": {
+      "A": 50,
+      "B": 50,
+      "C": 50,
+      "D": 50
+    },
+    "val": {
+      "A": 10,
+      "B": 10,
+      "C": 10,
+      "D": 10
+    },
+    "test": {
+      "A": 20,
+      "B": 20,
+      "C": 20,
+      "D": 20
+    }
+  },
+  "unique_source_ids": 320,
+  "duplicate_groups": 288,
+  "largest_duplicate_group": 13,
+  "near_duplicate_edges": 122,
+  "human_labels": "original human source labels transferred to Spanish; team confirmation pending",
+  "teacher_outputs": "not generated; pending teacher-labeling stage",
+  "files": {
+    "train.csv": {
+      "sha256": "d6eee7a977bb1168590beef4e85d1f61f71e60978ef3d04c7a1ae897f7199e8b",
+      "bytes": 24771
+    },
+    "val.csv": {
+      "sha256": "2a2bdf987bf4229306b6b5c6439ff53feb617edcbfb803e72a5459ca0237f7eb",
+      "bytes": 5313
+    },
+    "test.csv": {
+      "sha256": "f98fc99b573312b74772f1119a8d00c980d171c94567a75b17388ae18a2094e2",
+      "bytes": 9965
+    },
+    "provenance.csv": {
+      "sha256": "30cd320d389c169fb01df103a4c0d05d2664c4ef4f32c52d1fccce2510df0a07",
+      "bytes": 121964
+    },
+    "categories.json": {
+      "sha256": "dd4e40de92c46e3fc2516f47f15409788a4575ba13c981847f7c1f974f09f8be",
+      "bytes": 396
+    },
+    "translations_es.json": {
+      "sha256": "ee350c080a13d2dce76304c99a80ceebbc7a5843f2c1b4456cfecec21c652217",
+      "bytes": 19310
+    },
+    "curation_exclusions.json": {
+      "sha256": "ad4f3a78bf3ff085c3cd6ddec22362b01fdb3f7a436e0b8298ac30781c74d612",
+      "bytes": 1196
+    },
+    "selection_policy.json": {
+      "sha256": "e7529040355132d87774b7db8b5db53ab2f63b06f2951d8f25bb8e31641e3833",
+      "bytes": 629
+    },
+    "selection_decisions.csv": {
+      "sha256": "41df58ffcfd4299a96c734cde5a0c136fe649d07c076f2b8948faf46c9328363",
+      "bytes": 53576
+    },
+    "near_duplicate_edges.csv": {
+      "sha256": "5d090d760db84a387973f0b4102fc2db773755625bc61646d830dac68745a5d6",
+      "bytes": 6891
+    },
+    "source_receipt.json": {
+      "sha256": "c804a96574dcceebc2f1d88f7ca4e346ad8ff59265af84d17c0ea3219467ae89",
+      "bytes": 1326
+    },
+    "source_audit.json": {
+      "sha256": "ddace12c97ed2accbfd4a46d2a0f4a9d16192d872e66b01bd58a6ce8ee1063e3",
+      "bytes": 665
+    }
+  }
+}

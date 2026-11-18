@@ -1,0 +1,6 @@
+# Local caches and the verbatim source; download and checksum it with the script.
+__pycache__/
+*.py[cod]
+.venv/
+data/raw/
+tmp/

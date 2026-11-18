@@ -1,0 +1,201 @@
+id,texto,split,etiqueta_humana,etiqueta_profesor,logits_profesor,probabilidades_profesor,origen,source_id,grupo_duplicados,estado_revision
+ZEN-275,Actualización de Matrix detenida,train,,,,,real_adaptado_es,275,G-235134a1b1ab,pendiente_revision_equipo
+ZEN-354,Necesito cambiar el nombre de host,train,,,,,real_adaptado_es,354,G-8a6e2ede0078,pendiente_revision_equipo
+ZEN-468,Cambio de usuario y dirección de correo electrónico,train,,,,,real_adaptado_es,468,G-4830589807a8,pendiente_revision_equipo
+ZEN-602,¿Bloqueo de correo?,train,,,,,real_adaptado_es,602,G-b5e6585a2ee6,pendiente_revision_equipo
+ZEN-608,Outlook no funciona,train,,,,,real_adaptado_es,608,G-42612e9825a0,pendiente_revision_equipo
+ZEN-648,El buzón [EMAIL] no funciona,train,,,,,real_adaptado_es,648,G-e439406a8e38,pendiente_revision_equipo
+ZEN-695,Dirección de correo incorrecta,train,,,,,real_adaptado_es,695,G-03155611c1c9,pendiente_revision_equipo
+ZEN-703,Cifrado de correo electrónico,train,,,,,real_adaptado_es,703,G-e2872271871b,pendiente_revision_equipo
+ZEN-710,Cuenta de [LOCATION] bloqueada,train,,,,,real_adaptado_es,710,G-47dbc32d9871,pendiente_revision_equipo
+ZEN-746,El inicio de sesión mediante Okta no funciona,train,,,,,real_adaptado_es,746,G-2fc48ad76da0,pendiente_revision_equipo
+ZEN-770,firma en email sufre alteraciones,train,,,,,real_adaptado_es,770,G-908778e75361,pendiente_revision_equipo
+ZEN-779,CREACIÓN DE CORREO [NAME],train,,,,,real_adaptado_es,779,G-9ffa45c52f75,pendiente_revision_equipo
+ZEN-782,Duplicación de usuario,train,,,,,real_adaptado_es,782,G-3e6c53094879,pendiente_revision_equipo
+ZEN-787,Verificar cuenta de correo,train,,,,,real_adaptado_es,787,G-57760ec6e214,pendiente_revision_equipo
+ZEN-788,La cuenta de AD de [NAME] se sigue deshabilitando,train,,,,,real_adaptado_es,788,G-2e3f9fb1736b,pendiente_revision_equipo
+ZEN-791,Añadir nuevo colaborador,train,,,,,real_adaptado_es,791,G-884c052c2bfb,pendiente_revision_equipo
+ZEN-806,Acceso denegado a consultor externo,train,,,,,real_adaptado_es,806,G-26145e9fc3f4,pendiente_revision_equipo
+ZEN-810,Informe de pedidos abiertos de Discoverer,train,,,,,real_adaptado_es,810,G-28b79fef405b,pendiente_revision_equipo
+ZEN-821,Instalar aplicaciones,train,,,,,real_adaptado_es,821,G-f7e0accc823b,pendiente_revision_equipo
+ZEN-822,Habilitar Base Discovery,train,,,,,real_adaptado_es,822,G-51e117f65a4c,pendiente_revision_equipo
+ZEN-825,cuenta bloqueada,train,,,,,real_adaptado_es,825,G-efd521f5b277,pendiente_revision_equipo
+ZEN-834,[EMAIL] recibe un error de página al intentar iniciar sesión en US Bank,train,,,,,real_adaptado_es,834,G-e038555cba0e,pendiente_revision_equipo
+ZEN-839,Actualizar el programa Receira BX,train,,,,,real_adaptado_es,839,G-279fc9c1f1bc,pendiente_revision_equipo
+ZEN-842,No me aparecen las carpetas compartidas,train,,,,,real_adaptado_es,842,G-ab3399655bc5,pendiente_revision_equipo
+ZEN-843,interrumpido acceso a J:,train,,,,,real_adaptado_es,843,G-339f27d4438e,pendiente_revision_equipo
+ZEN-852,Problemas de BarTender,train,,,,,real_adaptado_es,852,G-aeb71db49c11,pendiente_revision_equipo
+ZEN-857,Acceso a Citrix [NAME],train,,,,,real_adaptado_es,857,G-cd2aa7f85526,pendiente_revision_equipo
+ZEN-861,no tengo outlook,train,,,,,real_adaptado_es,861,G-5085c7d90933,pendiente_revision_equipo
+ZEN-870,no puede abrir archivos pdf,train,,,,,real_adaptado_es,870,G-5280ed2dc828,pendiente_revision_equipo
+ZEN-872,Invitaciones a reuniones de Skype,train,,,,,real_adaptado_es,872,G-7c5291361f61,pendiente_revision_equipo
+ZEN-877,Acceso a MS Teams,train,,,,,real_adaptado_es,877,G-a91f8c5b2be4,pendiente_revision_equipo
+ZEN-904,Faltan carpetas en la unidad J,train,,,,,real_adaptado_es,904,G-8324520d0f8e,pendiente_revision_equipo
+ZEN-905,Dar acceso a carpeta restringida,train,,,,,real_adaptado_es,905,G-890228972f19,pendiente_revision_equipo
+ZEN-910,Acceso a IN[LOCATION]ET,train,,,,,real_adaptado_es,910,G-a4201eab6fd2,pendiente_revision_equipo
+ZEN-913,Instalar aplicación Office,train,,,,,real_adaptado_es,913,G-9edb13cff8d4,pendiente_revision_equipo
+ZEN-931,Excepción de McAfee,train,,,,,real_adaptado_es,931,G-ffb7e3242c0d,pendiente_revision_equipo
+ZEN-941,no puede entrar al correo,train,,,,,real_adaptado_es,941,G-cf892a8cf1e8,pendiente_revision_equipo
+ZEN-943,Configuración de certificado,train,,,,,real_adaptado_es,943,G-98e9a95ed2a6,pendiente_revision_equipo
+ZEN-958,Skype inestable - varios usuarios,train,,,,,real_adaptado_es,958,G-aa9ed3011e68,pendiente_revision_equipo
+ZEN-959,El teléfono no carga el correo,train,,,,,real_adaptado_es,959,G-4ef7fd7980b0,pendiente_revision_equipo
+ZEN-961,Citrix - [TICKET ID] - [NAME] ([COMPANY] [LOCATION]),train,,,,,real_adaptado_es,961,G-18f79650082d,pendiente_revision_equipo
+ZEN-962,Configuración perfil [NAME],train,,,,,real_adaptado_es,962,G-e7a01a8439cf,pendiente_revision_equipo
+ZEN-970,Fallo de inicio de sesión de [NAME] en cuenta de Microsoft,train,,,,,real_adaptado_es,970,G-20d29b94ce26,pendiente_revision_equipo
+ZEN-981,Aplicación BarTender (aplicación de impresión),train,,,,,real_adaptado_es,981,G-cd6d41e0f0d0,pendiente_revision_equipo
+ZEN-985,instalacion de google earth y basecamp,train,,,,,real_adaptado_es,985,G-134c4597450a,pendiente_revision_equipo
+ZEN-988,Sin conexión a Skype,train,,,,,real_adaptado_es,988,G-2aed469be4b9,pendiente_revision_equipo
+ZEN-1001,Desinstalar y reinstalar Skype,train,,,,,real_adaptado_es,1001,G-37c5dad3d19e,pendiente_revision_equipo
+ZEN-1005,No puedo iniciar sesión en Citrix de Fival,train,,,,,real_adaptado_es,1005,G-84d41ad2c204,pendiente_revision_equipo
+ZEN-1009,Habilitar la herramienta EXCEL-DAPI,train,,,,,real_adaptado_es,1009,G-bec26c0998c4,pendiente_revision_equipo
+ZEN-1015,cambio formato de excel en archivos,train,,,,,real_adaptado_es,1015,G-b6e95cd024e1,pendiente_revision_equipo
+ZEN-1018,Instalación de Parallels,train,,,,,real_adaptado_es,1018,G-3563c21d45eb,pendiente_revision_equipo
+ZEN-1023,Nueva dirección de correo electrónico,train,,,,,real_adaptado_es,1023,G-fd9898eda7e7,pendiente_revision_equipo
+ZEN-1034,Instalación de Microsoft Visio,train,,,,,real_adaptado_es,1034,G-f8612724ee9e,pendiente_revision_equipo
+ZEN-1036,Registrar usuario y comprar equipo - [LOCATION][TICKET ID],train,,,,,real_adaptado_es,1036,G-f1ecd404169b,pendiente_revision_equipo
+ZEN-1037,Cambio de correo [LOCATION],train,,,,,real_adaptado_es,1037,G-9ffa45c52f75,pendiente_revision_equipo
+ZEN-1047,Instalar [LOCATION] [NAME],train,,,,,real_adaptado_es,1047,G-f4f2e93481d9,pendiente_revision_equipo
+ZEN-1049,Ingreso a J desde notebook,train,,,,,real_adaptado_es,1049,G-17285914e16a,pendiente_revision_equipo
+ZEN-1051,no accede a el mail,train,,,,,real_adaptado_es,1051,G-82435294f685,pendiente_revision_equipo
+ZEN-1062,usuario bloqueado,train,,,,,real_adaptado_es,1062,G-efd521f5b277,pendiente_revision_equipo
+ZEN-1067,Bloqueo y cancelación de usuario - [NAME],train,,,,,real_adaptado_es,1067,G-efd521f5b277,pendiente_revision_equipo
+ZEN-1068,Empleado que se retira - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION]),train,,,,,real_adaptado_es,1068,G-ab2f2125b9f5,pendiente_revision_equipo
+ZEN-1079,No me funciona el outllok,train,,,,,real_adaptado_es,1079,G-e7fe9a991df4,pendiente_revision_equipo
+ZEN-1082,Bloqueo y cancelación de usuario - [NAME] [NAME],train,,,,,real_adaptado_es,1082,G-efd521f5b277,pendiente_revision_equipo
+ZEN-1083,Necesito reinstalar la herramienta Recortes,train,,,,,real_adaptado_es,1083,G-b55a12fd423d,pendiente_revision_equipo
+ZEN-1085,Instalación de Adobe Acrobat DC Pro,train,,,,,real_adaptado_es,1085,G-3a5729f440e9,pendiente_revision_equipo
+ZEN-1097,Problemas de Outlook,train,,,,,real_adaptado_es,1097,G-537bb9ccbf4a,pendiente_revision_equipo
+ZEN-1128,Acceso a la carpeta J:/REPOSITORIO e instalación del programa DANFEview,train,,,,,real_adaptado_es,1128,G-da3d19bdfb4e,pendiente_revision_equipo
+ZEN-1130,Creación de nueva carpeta,train,,,,,real_adaptado_es,1130,G-a324f2db99fc,pendiente_revision_equipo
+ZEN-1134,[NAME] bloqueado fuera de la PC,train,,,,,real_adaptado_es,1134,G-d809b566aad2,pendiente_revision_equipo
+ZEN-1145,No se puede enviar correo a [URL],train,,,,,real_adaptado_es,1145,G-0cf6cd342054,pendiente_revision_equipo
+ZEN-1152,No puedo acceder a un adjunto en un correo,train,,,,,real_adaptado_es,1152,G-2d6dfa347169,pendiente_revision_equipo
+ZEN-1170,Instalar el programa para acceder a la cuenta de Itaú,train,,,,,real_adaptado_es,1170,G-f51d436164a6,pendiente_revision_equipo
+ZEN-1176,"Crear usuario, acceso corporativo y cuenta de correo para nuevo empleado [NAME]. [LOCATION] ID [TICKET ID]",train,,,,,real_adaptado_es,1176,G-492fe7e22bed,pendiente_revision_equipo
+ZEN-1178,Audio/video de Skype,train,,,,,real_adaptado_es,1178,G-b1823e6f705c,pendiente_revision_equipo
+ZEN-1181,Cambio de UPN/identificador de correo,train,,,,,real_adaptado_es,1181,G-b9f4af9a7342,pendiente_revision_equipo
+ZEN-1195,Instalar el programa [LOCATION] (Receita Federal),train,,,,,real_adaptado_es,1195,G-d401fad4dab6,pendiente_revision_equipo
+ZEN-1210,[NAME] OUTLOOK [NAME] | URGENTE,train,,,,,real_adaptado_es,1210,G-04def06e3491,pendiente_revision_equipo
+ZEN-1212,Acceso a buzón de correo,train,,,,,real_adaptado_es,1212,G-8027b5c707d0,pendiente_revision_equipo
+ZEN-1216,Groups (J) no funciona,train,,,,,real_adaptado_es,1216,G-1022905f64ae,pendiente_revision_equipo
+ZEN-1236,Restablecimiento de Okta Verify,train,,,,,real_adaptado_es,1236,G-cec8e63accc4,pendiente_revision_equipo
+ZEN-1242,Instalación de programa,train,,,,,real_adaptado_es,1242,G-37d83e483ecc,pendiente_revision_equipo
+ZEN-1245,Recuperar crapetas y archivos de computador,train,,,,,real_adaptado_es,1245,G-4e9add5f3907,pendiente_revision_equipo
+ZEN-1273,Instalación del programa Datalogger Extech,train,,,,,real_adaptado_es,1273,G-7a1a03394bb9,pendiente_revision_equipo
+ZEN-1276,quitar accesos de carpeta RRHH,train,,,,,real_adaptado_es,1276,G-4edaa781dfed,pendiente_revision_equipo
+ZEN-1279,No puedo iniciar sesión en X-Flow,train,,,,,real_adaptado_es,1279,G-9c1f97e2f987,pendiente_revision_equipo
+ZEN-1289,Falta herramienta de análisis para Excel,train,,,,,real_adaptado_es,1289,G-1270e0256950,pendiente_revision_equipo
+ZEN-1293,Cuenta de AD eliminada,train,,,,,real_adaptado_es,1293,G-81b04c81c189,pendiente_revision_equipo
+ZEN-1306,Activación Skype en perfil [NAME],train,,,,,real_adaptado_es,1306,G-fc3e53f37769,pendiente_revision_equipo
+ZEN-1315,Nuevo usuario - [NAME] [USERNAME],train,,,,,real_adaptado_es,1315,G-41fa7b5ab2b5,pendiente_revision_equipo
+ZEN-1317,Acceso a carpeta Z (Obers),train,,,,,real_adaptado_es,1317,G-347cde0a6e09,pendiente_revision_equipo
+ZEN-1318,"Al conectar por VPN, no puedo acceder normalmente a la unidad R:, solo mediante IP",train,,,,,real_adaptado_es,1318,G-c415017740f1,pendiente_revision_equipo
+ZEN-1319,Enviar como delegado,train,,,,,real_adaptado_es,1319,G-4016aec10e30,pendiente_revision_equipo
+ZEN-1333,busqueda citrix mas lvs,train,,,,,real_adaptado_es,1333,G-52e130a7fc2f,pendiente_revision_equipo
+ZEN-1334,Problema con contraseña,train,,,,,real_adaptado_es,1334,G-aff18a8335cd,pendiente_revision_equipo
+ZEN-1335,Problema de Skype y OneNote,train,,,,,real_adaptado_es,1335,G-f48b53cb13b8,pendiente_revision_equipo
+ZEN-1337,Skype for Business no funciona,train,,,,,real_adaptado_es,1337,G-2aed469be4b9,pendiente_revision_equipo
+ZEN-1338,Acceso a carpeta compartida COMEX,train,,,,,real_adaptado_es,1338,G-16b60c737354,pendiente_revision_equipo
+ZEN-1340,El portátil Dell no se conecta a la unidad R.,train,,,,,real_adaptado_es,1340,G-df8cc1c5c5c1,pendiente_revision_equipo
+ZEN-1352,Archivos perdidos de OneDrive,train,,,,,real_adaptado_es,1352,G-069b274260c6,pendiente_revision_equipo
+ZEN-1354,Falta herramienta de análisis,train,,,,,real_adaptado_es,1354,G-6242d3c77208,pendiente_revision_equipo
+ZEN-1357,Accesibilidad de Skype,train,,,,,real_adaptado_es,1357,G-962ea7bdbcd3,pendiente_revision_equipo
+ZEN-1359,Skype no se conecta,train,,,,,real_adaptado_es,1359,G-2aed469be4b9,pendiente_revision_equipo
+ZEN-1368,Skype no funciona,train,,,,,real_adaptado_es,1368,G-2aed469be4b9,pendiente_revision_equipo
+ZEN-1377,Mal funcionamiento de Skype,train,,,,,real_adaptado_es,1377,G-2aed469be4b9,pendiente_revision_equipo
+ZEN-1378,Habilitación de acceso,train,,,,,real_adaptado_es,1378,G-35b10e957b1d,pendiente_revision_equipo
+ZEN-1380,Dificultad para acceder a Skype,train,,,,,real_adaptado_es,1380,G-4d148d83a4fb,pendiente_revision_equipo
+ZEN-1384,SKYPE [LOCATION] BUSINESS,train,,,,,real_adaptado_es,1384,G-bc65a3c85de8,pendiente_revision_equipo
+ZEN-1386,Conexion a Skype,train,,,,,real_adaptado_es,1386,G-66c95874ef4e,pendiente_revision_equipo
+ZEN-1390,problema con activacion de office,train,,,,,real_adaptado_es,1390,G-3e18d3fdaadf,pendiente_revision_equipo
+ZEN-1400,[NAME] no consigue acceder a su computadora,train,,,,,real_adaptado_es,1400,G-16774ff558ef,pendiente_revision_equipo
+ZEN-1401,Acceso a Carpetas,train,,,,,real_adaptado_es,1401,G-890228972f19,pendiente_revision_equipo
+ZEN-1403,Acceso a carpetas del servidor,train,,,,,real_adaptado_es,1403,G-890228972f19,pendiente_revision_equipo
+ZEN-1404,Accesos [LOCATION] para el equipo de TI [ADDRESS] América,train,,,,,real_adaptado_es,1404,G-8dc22c6f746d,pendiente_revision_equipo
+ZEN-1411,Delegar acceso para [SERVER],train,,,,,real_adaptado_es,1411,G-08b9ed446c38,pendiente_revision_equipo
+ZEN-1421,Problema con mi usuario,train,,,,,real_adaptado_es,1421,G-498a47d7627e,pendiente_revision_equipo
+ZEN-1427,[TICKET ID] Empleado que se retira: el usuario [NAME] ([COMPANY]; [LOCATION]) dejará [COMPANY] el [DATE],train,,,,,real_adaptado_es,1427,G-688749a393eb,pendiente_revision_equipo
+ZEN-1432,Unión de equipos al dominio,train,,,,,real_adaptado_es,1432,G-caa7225a100c,pendiente_revision_equipo
+ZEN-1433,Usuario [EMAIL] bloqueado,train,,,,,real_adaptado_es,1433,G-efd521f5b277,pendiente_revision_equipo
+ZEN-1439,desbloquear usuario,train,,,,,real_adaptado_es,1439,G-efd521f5b277,pendiente_revision_equipo
+ZEN-1443,Nueva carpeta en [SERVER],train,,,,,real_adaptado_es,1443,G-494e054204a8,pendiente_revision_equipo
+ZEN-1461,Questback [LOCATION] (Sender Policy Framework),train,,,,,real_adaptado_es,1461,G-8076bbc47837,pendiente_revision_equipo
+ZEN-1491,Acceso a archivos compartidos - [TICKET ID] - [NAME] (EXTERNO. [LOCATION]),train,,,,,real_adaptado_es,1491,G-f3f13680352d,pendiente_revision_equipo
+ZEN-1541,Acceso carpeta Produccion en Z,train,,,,,real_adaptado_es,1541,G-5be141c640b0,pendiente_revision_equipo
+ZEN-1634,Acceso a archivos compartidos - [TICKET ID] - [NAME] ([COMPANY]A. Externo),train,,,,,real_adaptado_es,1634,G-f3f13680352d,pendiente_revision_equipo
+ZEN-1676,Las credenciales de ADM no funcionan hasta reiniciar las computadoras cliente,train,,,,,real_adaptado_es,1676,G-bc0f4232442a,pendiente_revision_equipo
+ZEN-1699,Acceso a archivos compartidos - [TICKET ID] - [NAME] ([COMPANY]),train,,,,,real_adaptado_es,1699,G-f3f13680352d,pendiente_revision_equipo
+ZEN-1744,Necesito acceso a carpeta pública,train,,,,,real_adaptado_es,1744,G-0cc3747ead91,pendiente_revision_equipo
+ZEN-1746,Acceso a archivos compartidos - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION]),train,,,,,real_adaptado_es,1746,G-f3f13680352d,pendiente_revision_equipo
+ZEN-1866,Se necesitan derechos de administrador para [LOCATION],train,,,,,real_adaptado_es,1866,G-a0f9b005dd45,pendiente_revision_equipo
+ZEN-1952,"Teléfono nuevo, necesito restablecer Okta. Teléfono nuevo, necesito restablecer Okta.",train,,,,,real_adaptado_es,1952,G-f82cbae4057f,pendiente_revision_equipo
+ZEN-2139,Instalar agente Nessus en [LOCATION]-DB01,train,,,,,real_adaptado_es,2139,G-c14ebf5da660,pendiente_revision_equipo
+ZEN-2283,Restablecer la contraseña cuanto antes,train,,,,,real_adaptado_es,2283,G-e5dc6c9f3b17,pendiente_revision_equipo
+ZEN-2368,Restaurar objeto de AD [NAME],train,,,,,real_adaptado_es,2368,G-67666c18a3a1,pendiente_revision_equipo
+ZEN-2411,Se necesitan derechos de administrador local para [SERVER],train,,,,,real_adaptado_es,2411,G-a0f9b005dd45,pendiente_revision_equipo
+ZEN-2429,"Editar permisos en grupo de AD: [SERVER]_Publishing. Por favor, conceder permisos de gestión de usuarios al siguiente grupo de AD: [SERVER]_Publishing",train,,,,,real_adaptado_es,2429,G-dc257bf1f584,pendiente_revision_equipo
+ZEN-2452,Problemas de [SOFTWARE],train,,,,,real_adaptado_es,2452,G-a8c2bd172fdf,pendiente_revision_equipo
+ZEN-2567,Crear nuevo usuario [LOCATION] - de [NAME]. [NAME],train,,,,,real_adaptado_es,2567,G-4583d8069b5f,pendiente_revision_equipo
+ZEN-2711,Restablecimiento de contraseña de [NAME],train,,,,,real_adaptado_es,2711,G-70f4adb23f79,pendiente_revision_equipo
+ZEN-2720,Permitir a los agentes de soporte de [COMPANY] acceso a [LOCATION] OU,train,,,,,real_adaptado_es,2720,G-09d56b50d5b9,pendiente_revision_equipo
+ZEN-2737,Creación de una lista de distribución,train,,,,,real_adaptado_es,2737,G-4566cdc46873,pendiente_revision_equipo
+ZEN-2781,Recuperar archivo en servidor de archivos,train,,,,,real_adaptado_es,2781,G-63c7d36e5828,pendiente_revision_equipo
+ZEN-2786,Habilitar acceso a la carpeta J: Marketing. ¡Buenos días! Necesito que me habiliten el acceso a la carpeta J: Marketing.,train,,,,,real_adaptado_es,2786,G-aa602b2a5c9e,pendiente_revision_equipo
+ZEN-2817,ingreso skipe [Image],train,,,,,real_adaptado_es,2817,G-71abadd18875,pendiente_revision_equipo
+ZEN-2907,Acceso a las carpetas de la red,train,,,,,real_adaptado_es,2907,G-890228972f19,pendiente_revision_equipo
+ZEN-3121,El seguimiento de cambios de Word no funciona,train,,,,,real_adaptado_es,3121,G-2f8efc329298,pendiente_revision_equipo
+ZEN-3289,Permiso para Skype,train,,,,,real_adaptado_es,3289,G-b514bde5dc02,pendiente_revision_equipo
+ZEN-3295,Accesos - [NAME],train,,,,,real_adaptado_es,3295,G-da14e8cc73af,pendiente_revision_equipo
+ZEN-3698,Eliminar cuenta de AD pure[LOCATION],train,,,,,real_adaptado_es,3698,G-4ca7d4f56e89,pendiente_revision_equipo
+ZEN-3761,Habilitación de acceso a hoja de cálculo,train,,,,,real_adaptado_es,3761,G-75118ae93f41,pendiente_revision_equipo
+ZEN-3788,Problemas para descargar Adobe Creative Cloud,train,,,,,real_adaptado_es,3788,G-f7160dc08e4f,pendiente_revision_equipo
+ZEN-4352,Necesito acceso a la unidad R,train,,,,,real_adaptado_es,4352,G-a88875b45a28,pendiente_revision_equipo
+ZEN-4514,Configurar McAfee Web Gateway [LOCATION],train,,,,,real_adaptado_es,4514,G-54205ff8d88f,pendiente_revision_equipo
+ZEN-4539,Acceso a carpeta de red,train,,,,,real_adaptado_es,4539,G-890228972f19,pendiente_revision_equipo
+ZEN-4572,Instalación de certificado A3,train,,,,,real_adaptado_es,4572,G-8902c6b4af1f,pendiente_revision_equipo
+ZEN-4772,Cambio del nivel de acceso del colaborador [EMAIL],train,,,,,real_adaptado_es,4772,G-73739fc12c3a,pendiente_revision_equipo
+ZEN-4813,Acceso a carpeta para usuario,train,,,,,real_adaptado_es,4813,G-890228972f19,pendiente_revision_equipo
+ZEN-4988,[NAME] tiene su cuenta bloqueada.,train,,,,,real_adaptado_es,4988,G-efd521f5b277,pendiente_revision_equipo
+ZEN-5864,Recuperar documento de Excel,train,,,,,real_adaptado_es,5864,G-1b430f75755f,pendiente_revision_equipo
+ZEN-6385,Estado del sistema [SERVER],train,,,,,real_adaptado_es,6385,G-ffb22d8abe9c,pendiente_revision_equipo
+ZEN-6398,Cuenta de administrador local para computadora de desarrollo,train,,,,,real_adaptado_es,6398,G-bd4c4d903a21,pendiente_revision_equipo
+ZEN-6456,[SERVER] - Falta actualización de microcódigo,train,,,,,real_adaptado_es,6456,G-eeadf71a6b4b,pendiente_revision_equipo
+ZEN-6531,Cambio de la unidad H,train,,,,,real_adaptado_es,6531,G-eba0bd088b14,pendiente_revision_equipo
+ZEN-6671,Instalación de Java en [SERVER],train,,,,,real_adaptado_es,6671,G-f6be07df30b0,pendiente_revision_equipo
+ZEN-6718,[SERVER] - Agente de McAfee desactualizado,train,,,,,real_adaptado_es,6718,G-041f6660b3b0,pendiente_revision_equipo
+ZEN-6767,Necesito que habiliten acceso a la carpeta J/RH,train,,,,,real_adaptado_es,6767,G-9eee8694b44d,pendiente_revision_equipo
+ZEN-7051,Sin acceso a GTC_SLAR,train,,,,,real_adaptado_es,7051,G-cf36909bd85f,pendiente_revision_equipo
+ZEN-7165,Acceso a carpetas y correos de [NAME],train,,,,,real_adaptado_es,7165,G-890228972f19,pendiente_revision_equipo
+ZEN-7244,Recuperar versión anterior de un archivo,train,,,,,real_adaptado_es,7244,G-beaffffd120e,pendiente_revision_equipo
+ZEN-7305,Acceso a LightHouse,train,,,,,real_adaptado_es,7305,G-8a971de5390f,pendiente_revision_equipo
+ZEN-7375,Acceso de administrador en AD,train,,,,,real_adaptado_es,7375,G-30c3286a880d,pendiente_revision_equipo
+ZEN-7500,Cambio de contraseña a través de VPN,train,,,,,real_adaptado_es,7500,G-873188462f77,pendiente_revision_equipo
+ZEN-7645,Falta un archivo de presupuesto en mi carpeta y no he podido encontrarlo en la computadora,train,,,,,real_adaptado_es,7645,G-793b743c976e,pendiente_revision_equipo
+ZEN-7690,Sin acceso al sitio de equipo de SharePoint,train,,,,,real_adaptado_es,7690,G-f28b18464623,pendiente_revision_equipo
+ZEN-7867,La hoja de cálculo no está en la red.,train,,,,,real_adaptado_es,7867,G-ecbc535d954b,pendiente_revision_equipo
+ZEN-7894,Archivo de Excel en SharePoint corrupto,train,,,,,real_adaptado_es,7894,G-40cac229b2b9,pendiente_revision_equipo
+ZEN-8015,Eliminar duplicados de F1 en Active Directory,train,,,,,real_adaptado_es,8015,G-e63317b997a6,pendiente_revision_equipo
+ZEN-8058,Computadora con actualizaciones pendientes,train,,,,,real_adaptado_es,8058,G-e42687b91c53,pendiente_revision_equipo
+ZEN-8347,Project Online no funciona,train,,,,,real_adaptado_es,8347,G-e746743c1062,pendiente_revision_equipo
+ZEN-8471,Acceso a la carpeta en J,train,,,,,real_adaptado_es,8471,G-fd8081337a1a,pendiente_revision_equipo
+ZEN-8479,Habilitar acceso a carpeta,train,,,,,real_adaptado_es,8479,G-890228972f19,pendiente_revision_equipo
+ZEN-8636,LVS no responde. LVS no acepta mi contraseña para iniciar sesión.,train,,,,,real_adaptado_es,8636,G-f22ee19b80d4,pendiente_revision_equipo
+ZEN-8655,Inicio de sesión en Citrix para [LOCATION] y [NAME],train,,,,,real_adaptado_es,8655,G-58051ccce494,pendiente_revision_equipo
+ZEN-9075,Acceso a nuevo directorio,train,,,,,real_adaptado_es,9075,G-890228972f19,pendiente_revision_equipo
+ZEN-9091,Acceso a carpetas de la red,train,,,,,real_adaptado_es,9091,G-890228972f19,pendiente_revision_equipo
+ZEN-9143,Acceso a la carpeta de la red,train,,,,,real_adaptado_es,9143,G-890228972f19,pendiente_revision_equipo
+ZEN-9561,Acceso a las carpetas - mismos accesos que [NAME],train,,,,,real_adaptado_es,9561,G-890228972f19,pendiente_revision_equipo
+ZEN-9767,"Cancelación de usuario y accesos de [NAME]. Por favor, cancelar el usuario de [NAME] y crear un alias para el correo de [NAME], de acuerdo con el documento adjunto. ¡Gracias!",train,,,,,real_adaptado_es,9767,G-b5255b9803de,pendiente_revision_equipo
+ZEN-9789,"Restricción de acceso. Buenos días. Por favor, restringir el acceso a la carpeta Relatório - estoque en el grupo J, dejándola disponible solo para: [NAME]; [NAME]; [NAME]; [NAME]. [Image]",train,,,,,real_adaptado_es,9789,G-e78c2d197036,pendiente_revision_equipo
+ZEN-10178,Página de actualización del perfil de intranet,train,,,,,real_adaptado_es,10178,G-05bea3a2af3b,pendiente_revision_equipo
+ZEN-10735,Error al enviar archivo mediante E-CAC,train,,,,,real_adaptado_es,10735,G-54d3cf05104b,pendiente_revision_equipo
+ZEN-10745,La cuenta se bloquea repetidamente,train,,,,,real_adaptado_es,10745,G-eb33794d4c8d,pendiente_revision_equipo
+ZEN-10818,Permitir acceso a carpeta de la red,train,,,,,real_adaptado_es,10818,G-890228972f19,pendiente_revision_equipo
+ZEN-10981,Acceso a N:/MA Stations,train,,,,,real_adaptado_es,10981,G-74828e4faab8,pendiente_revision_equipo
+ZEN-10996,McAfee Endpoint Security en [SERVER],train,,,,,real_adaptado_es,10996,G-c84361983f4f,pendiente_revision_equipo
+ZEN-11138,Acceso a bucket de S3,train,,,,,real_adaptado_es,11138,G-c7d007452a7f,pendiente_revision_equipo
+ZEN-11437,[SERVER] - Problema con agente de McAfee,train,,,,,real_adaptado_es,11437,G-74717b2d2813,pendiente_revision_equipo
+ZEN-11551,Crear contacto externo en AD,train,,,,,real_adaptado_es,11551,G-5d218e162be0,pendiente_revision_equipo
+ZEN-13764,"No puedo acceder al sitio web de formación requerido. Hola. Nos avisaron de una formación que vence a finales de junio y se suponía que nuestras credenciales habituales funcionarían. Cuando intenté iniciar sesión, el sitio no aceptó mis credenciales. ¿Pueden comprobar por qué no puedo entrar? Estaba trabajando desde casa y conectado mediante [LOCATION] cuando lo intenté. [LOCATION] se proporciona aquí: [URL]. Gracias, [NAME]",train,,,,,real_adaptado_es,13764,G-9de041d9275b,pendiente_revision_equipo
+ZEN-13997,Error de Microsoft Office,train,,,,,real_adaptado_es,13997,G-ddf9e7b22928,pendiente_revision_equipo
+ZEN-14236,Error del paquete Office,train,,,,,real_adaptado_es,14236,G-243d172512b9,pendiente_revision_equipo
