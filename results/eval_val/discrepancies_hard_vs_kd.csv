@@ -1,0 +1,5 @@
+id,texto,etiqueta_humana,pred_e0_tfidf,pred_e1_qwen,pred_e2_hard,conf_e2_hard,pred_e3_kd,conf_e3_kd,discrepan_hard_kd,probs_e2_hard,probs_e3_kd
+ZEN-727,Reconfigurar [LOCATION] en un teléfono nuevo,D,D,D,A,0.414,D,0.4057,1,"[0.414, 0.1028, 0.1807, 0.3025]","[0.325, 0.0736, 0.1957, 0.4057]"
+ZEN-926,No puedo acceder a los archivos,B,D,B,A,0.3493,D,0.3513,1,"[0.3493, 0.0934, 0.297, 0.2604]","[0.291, 0.0595, 0.2982, 0.3513]"
+ZEN-1026,El calendario de Outlook no se puede ver,C,C,C,C,0.4157,D,0.5016,1,"[0.1538, 0.0479, 0.4157, 0.3826]","[0.0967, 0.0287, 0.373, 0.5016]"
+ZEN-1030,Permiso para unidad R,B,D,B,B,0.2955,D,0.2919,1,"[0.2345, 0.2955, 0.2075, 0.2625]","[0.2306, 0.2512, 0.2263, 0.2919]"

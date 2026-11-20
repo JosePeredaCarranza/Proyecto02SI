@@ -1,0 +1,5 @@
+experimento,modelo,split,accuracy,f1_macro,p50_ms,p95_ms,throughput_tps,tamano_pesos_mb,ram_modelo_mb,origen_benchmark
+E1,Profesor Qwen 3B,val,0.75,0.750525,1066.463,2264.864,0.86,2325.76,2304.0,traza_congelada_renzo (split=val)
+E0,TF-IDF + LR,val,0.65,0.645814,0.618,0.694,1591.15,0.06,0.32,local_live
+E2,Estudiante A - duro,val,0.725,0.723181,19.937,40.053,45.66,516.25,516.23,local_live
+E3,Estudiante B - KD,val,0.7,0.695933,20.092,38.467,45.23,516.25,516.23,local_live
