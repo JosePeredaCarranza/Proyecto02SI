@@ -1,0 +1,5 @@
+id,texto,split,origen,etiqueta_humana
+FIX-VA-01,Al reincorporarme necesito que habiliten nuevamente mi usuario corporativo.,val,fixture_sintetico,A
+FIX-VA-02,El directorio de presupuestos aparece con acceso denegado en la unidad J.,val,fixture_sintetico,B
+FIX-VA-03,Los eventos de Teams no se sincronizan con la agenda de Microsoft 365.,val,fixture_sintetico,C
+FIX-VA-04,Solicito actualizar el certificado del programa de facturación.,val,fixture_sintetico,D

@@ -1,0 +1,15 @@
+model_id: distilbert/distilbert-base-multilingual-cased
+revision: 45c032ab32cc946ad88a166f7cb282f58c753c2e  # Base común para E2 y E3.
+device: cpu
+seed: 42
+max_length: 128
+batch_size: 8
+epochs: 3
+learning_rate: 0.00002
+weight_decay: 0.01
+temperature: 2.0
+alpha: 0.5
+selection_metric: f1_macro
+num_threads: 4
+# La selección por validación exige revisión humana cerrada. --fixed-epochs guarda la última época.
+# --dry-run no descarga modelos ni entrena.

@@ -5,3 +5,5 @@ __pycache__/
 data/raw/
 tmp/
 .teacher-work/
+/models/
+/results/smoke/

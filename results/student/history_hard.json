@@ -1,0 +1,17 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 1.3674371337890625,
+    "max_grad_norm_before_clip": 4.535827159881592
+  },
+  {
+    "epoch": 2,
+    "train_loss": 1.1931556463241577,
+    "max_grad_norm_before_clip": 5.175361633300781
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.8085822808742523,
+    "max_grad_norm_before_clip": 9.81050968170166
+  }
+]

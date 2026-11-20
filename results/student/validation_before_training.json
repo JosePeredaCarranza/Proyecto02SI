@@ -1,0 +1,26 @@
+{
+  "split": "val",
+  "optimizer_steps": 0,
+  "initial_state_sha256": "96e96076a21e818d8aa0ef38261b3be23d7ba9c21ce66613a63243d299641006",
+  "reference": "original_corpus_labels_on_spanish_adaptations",
+  "reference_sha256": "2a2bdf987bf4229306b6b5c6439ff53feb617edcbfb803e72a5459ca0237f7eb",
+  "checkpoint_revision": "45c032ab32cc946ad88a166f7cb282f58c753c2e",
+  "seed": 42,
+  "correct": 10,
+  "predicted_by_class": {
+    "A": 0,
+    "B": 0,
+    "C": 0,
+    "D": 40
+  },
+  "accuracy": 0.25,
+  "f1_macro": 0.1,
+  "f1_per_class": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 0.0,
+    "D": 0.4
+  },
+  "count": 40,
+  "absent_class_policy": "F1=0; macro sobre A/B/C/D"
+}
