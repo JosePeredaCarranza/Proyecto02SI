@@ -14,7 +14,8 @@ from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from data_utils import load_csv, load_source, sha256, write_csv
+from data_utils import RAW, load_csv, load_source, sha256, write_csv
+from download_source import EXPECTED
 from validate_dataset import validate
 import apply_team_review
 
@@ -24,14 +25,27 @@ class DatasetTests(unittest.TestCase):
     def setUpClass(cls):
         cls.report = validate(ROOT / "data")
 
-    def test_real_source_and_splits_pass(self):
-        self.assertTrue(self.report["source_files_checked_against_publisher"])
+    def test_prepared_splits_pass(self):
         self.assertEqual([self.report["counts"][s]["rows"] for s in ("train", "val", "test")], [200, 40, 80])
         self.assertEqual(self.report["cross_split_duplicate_families"], 0)
 
+    @unittest.skipUnless(
+        all((RAW / name).is_file() for name in EXPECTED),
+        "Los CSV originales se descargan aparte y no forman parte del checkout.",
+    )
+    def test_source_files_checked_against_publisher(self):
+        self.assertTrue(self.report["source_files_checked_against_publisher"])
+
     def test_no_unperformed_human_reviews_claimed(self):
-        self.assertFalse(self.report["team_review_complete"])
-        self.assertEqual(self.report["team_reviews_completed"], [0, 0])
+        review_files = [ROOT / f"data/review/reviewer_{i}.csv" for i in (1, 2)]
+        actual_counts = [
+            sum(row["etiqueta"] in {"A", "B", "C", "D"} and bool(row["revisor"].strip() and row["fecha"].strip())
+                for row in load_csv(path))
+            for path in review_files
+        ]
+        self.assertEqual(self.report["team_reviews_completed"], actual_counts)
+        if actual_counts != [120, 120]:
+            self.assertFalse(self.report["team_review_complete"])
 
     def test_text_corruption_is_detected_by_manifest(self):
         with tempfile.TemporaryDirectory(prefix="pe2_corruption_") as folder:
