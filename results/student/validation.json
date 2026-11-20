@@ -1,0 +1,122 @@
+{
+  "split": "val",
+  "reference": "original_corpus_labels_on_spanish_adaptations",
+  "reference_sha256": "2a2bdf987bf4229306b6b5c6439ff53feb617edcbfb803e72a5459ca0237f7eb",
+  "reference_count_by_class": {
+    "B": 10,
+    "C": 10,
+    "D": 10,
+    "A": 10
+  },
+  "dataset_commit": "24589ac4d725b78093ed46960f44b9d0f8e3e106",
+  "source_doi": "10.5281/zenodo.7648117",
+  "team_review_complete": false,
+  "classification_labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "controls": {
+    "comparable": true,
+    "purpose": "PROVISIONAL_TRAINING",
+    "optimizer_steps_each": 75,
+    "initial_state_sha256": "96e96076a21e818d8aa0ef38261b3be23d7ba9c21ce66613a63243d299641006",
+    "test_used": false
+  },
+  "models": {
+    "hard": {
+      "accuracy": 0.725,
+      "f1_macro": 0.7231811145510836,
+      "f1_per_class": {
+        "A": 0.7,
+        "B": 0.7368421052631579,
+        "C": 0.7058823529411765,
+        "D": 0.75
+      },
+      "count": 40,
+      "absent_class_policy": "F1=0; macro sobre A/B/C/D",
+      "correct": 29,
+      "confusion_matrix": [
+        [
+          7,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          7,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          6,
+          3
+        ],
+        [
+          1,
+          0,
+          0,
+          9
+        ]
+      ],
+      "model_weights_sha256": "34ec816fef2a0c8e6a5689461a0c862ea53beb1e5f7ec9002a2f68fafc7808b8",
+      "epoch": 3
+    },
+    "kd": {
+      "accuracy": 0.7,
+      "f1_macro": 0.6959325396825397,
+      "f1_per_class": {
+        "A": 0.7777777777777778,
+        "B": 0.6666666666666666,
+        "C": 0.625,
+        "D": 0.7142857142857143
+      },
+      "count": 40,
+      "absent_class_policy": "F1=0; macro sobre A/B/C/D",
+      "correct": 28,
+      "confusion_matrix": [
+        [
+          7,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          6,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          5,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          10
+        ]
+      ],
+      "model_weights_sha256": "f292a8984a67a93840f27c55c9300ae6981e3d71119cec1518e9e8485ed0f920",
+      "epoch": 3
+    }
+  },
+  "paired": {
+    "both_correct": 27,
+    "hard_only": 2,
+    "kd_only": 1,
+    "both_wrong": 10,
+    "different_predictions": 4
+  },
+  "kd_minus_hard": {
+    "accuracy": -0.025000000000000022,
+    "f1_macro": -0.02724857486854393
+  }
+}

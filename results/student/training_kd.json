@@ -1,0 +1,112 @@
+{
+  "mode": "kd",
+  "purpose": "PROVISIONAL_TRAINING",
+  "backend": "transformers",
+  "config": {
+    "model_id": "distilbert/distilbert-base-multilingual-cased",
+    "revision": "45c032ab32cc946ad88a166f7cb282f58c753c2e",
+    "device": "cpu",
+    "seed": 42,
+    "max_length": 128,
+    "batch_size": 8,
+    "epochs": 3,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "temperature": 2.0,
+    "alpha": 0.5,
+    "selection_metric": "f1_macro",
+    "num_threads": 4
+  },
+  "identity": {
+    "model_id": "distilbert/distilbert-base-multilingual-cased",
+    "resolved_revision": "45c032ab32cc946ad88a166f7cb282f58c753c2e",
+    "local_base_sha256": null,
+    "tokenizer_sha256": "5c68a14c43591a7d35ab436ecbdd8f922296b3d54d9ef5e62effaad83b274f02",
+    "categories": {
+      "A": {
+        "source_label": "Active Directory",
+        "name_es": "Identidad y cuentas de dominio"
+      },
+      "B": {
+        "source_label": "Fileservice",
+        "name_es": "Archivos y carpetas compartidas"
+      },
+      "C": {
+        "source_label": "O365",
+        "name_es": "Correo y colaboración Microsoft 365"
+      },
+      "D": {
+        "source_label": "Software",
+        "name_es": "Software y aplicaciones generales"
+      }
+    }
+  },
+  "environment": {
+    "utc": "2026-11-20T18:32:30.647106+00:00",
+    "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "torch": "2.11.0",
+      "numpy": "2.3.5",
+      "scikit-learn": "1.8.0",
+      "transformers": "4.57.6",
+      "gradio": null,
+      "PyYAML": "6.0.3"
+    }
+  },
+  "device": "cpu",
+  "cuda_device_name": null,
+  "dtype": "torch.float32",
+  "initial_state_sha256": "96e96076a21e818d8aa0ef38261b3be23d7ba9c21ce66613a63243d299641006",
+  "input_sha256": {
+    "train": "d6eee7a977bb1168590beef4e85d1f61f71e60978ef3d04c7a1ae897f7199e8b",
+    "val": "2a2bdf987bf4229306b6b5c6439ff53feb617edcbfb803e72a5459ca0237f7eb",
+    "teacher": "3b35566b7e06b114e1c60e8e2748b1e23f6b65275b8b326a501cef9039e879d5",
+    "categories": "dd4e40de92c46e3fc2516f47f15409788a4575ba13c981847f7c1f974f09f8be",
+    "teacher_manifest": "08f79101590286c969279ebc101691c6494d7d93c085cbace6f3fba637bff489",
+    "manifest": "95bb93c06919b5ed79d43f0d91a32fe1cb3caeb38d3287db13d033c3cee25f6d"
+  },
+  "label_to_id": {
+    "A": 0,
+    "B": 1,
+    "C": 2,
+    "D": 3
+  },
+  "categories": {
+    "A": {
+      "source_label": "Active Directory",
+      "name_es": "Identidad y cuentas de dominio"
+    },
+    "B": {
+      "source_label": "Fileservice",
+      "name_es": "Archivos y carpetas compartidas"
+    },
+    "C": {
+      "source_label": "O365",
+      "name_es": "Correo y colaboración Microsoft 365"
+    },
+    "D": {
+      "source_label": "Software",
+      "name_es": "Software y aplicaciones generales"
+    }
+  },
+  "teacher": {
+    "model_id": "Qwen/Qwen2.5-3B-Instruct",
+    "prompt_version": "ticket_service_es_v1",
+    "run_hash": "08f79101590286c969279ebc101691c6494d7d93c085cbace6f3fba637bff489",
+    "score_method": "raw_next_token_logits",
+    "stored_prob_temperature": 2.0
+  },
+  "train_count": 200,
+  "val_count": 40,
+  "optimizer": "AdamW",
+  "gradient_clip_norm": 1.0,
+  "selection": "ultima_epoca_prefijada",
+  "val_used": false,
+  "test_used": false,
+  "status": "completed",
+  "optimizer_steps": 75,
+  "selected_epoch": 3,
+  "checkpoint_state_sha256": "fe1a96dd9b495b1de6187d7a030e93d750e607d5e8314728f9df572cbb0e380c",
+  "final_state_sha256": "fe1a96dd9b495b1de6187d7a030e93d750e607d5e8314728f9df572cbb0e380c"
+}

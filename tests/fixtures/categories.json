@@ -1,0 +1,6 @@
+{
+  "A": {"source_label": "Active Directory", "name_es": "Identidad y cuentas de dominio"},
+  "B": {"source_label": "Fileservice", "name_es": "Archivos y carpetas compartidas"},
+  "C": {"source_label": "O365", "name_es": "Correo y colaboración Microsoft 365"},
+  "D": {"source_label": "Software", "name_es": "Software y aplicaciones generales"}
+}

@@ -1,0 +1,42 @@
+{
+  "comparable": true,
+  "purpose": "PROVISIONAL_TRAINING",
+  "optimizer_steps_each": 75,
+  "initial_state_sha256": "96e96076a21e818d8aa0ef38261b3be23d7ba9c21ce66613a63243d299641006",
+  "test_used": false,
+  "dataset_commit": "24589ac4d725b78093ed46960f44b9d0f8e3e106",
+  "base_revision": "45c032ab32cc946ad88a166f7cb282f58c753c2e",
+  "base_weights_sha256": "fcf002be901b9ad708e0df430b8d18deaa4b3fe3519e24e9017a5ee17ca2c228",
+  "selection": "ultima_epoca_prefijada",
+  "validation_used": false,
+  "checkpoints": {
+    "hard": {
+      "file": "student_hard/model.safetensors",
+      "bytes": 541323528,
+      "file_sha256": "34ec816fef2a0c8e6a5689461a0c862ea53beb1e5f7ec9002a2f68fafc7808b8",
+      "state_sha256": "94ae92a124595a34300993ae0bde1d1cc6859ed4791bf458091964654b3efcd1",
+      "reload_verified": true,
+      "finite_logits_count": 4,
+      "epochs": 3,
+      "training_loss": [
+        1.3674371337890625,
+        1.1931556463241577,
+        0.8085822808742523
+      ]
+    },
+    "kd": {
+      "file": "student_kd/model.safetensors",
+      "bytes": 541323528,
+      "file_sha256": "f292a8984a67a93840f27c55c9300ae6981e3d71119cec1518e9e8485ed0f920",
+      "state_sha256": "fe1a96dd9b495b1de6187d7a030e93d750e607d5e8314728f9df572cbb0e380c",
+      "reload_verified": true,
+      "finite_logits_count": 4,
+      "epochs": 3,
+      "training_loss": [
+        2.8368572330474855,
+        2.544143362045288,
+        1.8812329483032226
+      ]
+    }
+  }
+}

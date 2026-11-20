@@ -1,0 +1,11 @@
+id,texto,split,origen,etiqueta_humana
+FIX-TR-01,Mi cuenta de dominio quedó bloqueada tras varios intentos de ingreso.,train,fixture_sintetico,
+FIX-TR-02,Crear una identidad corporativa para la nueva integrante del área.,train,fixture_sintetico,
+FIX-TR-03,No puedo escribir en la carpeta compartida del servidor.,train,fixture_sintetico,
+FIX-TR-04,Falta restaurar un documento eliminado de la unidad de archivos.,train,fixture_sintetico,
+FIX-TR-05,Outlook duplica todas las reuniones de mi calendario.,train,fixture_sintetico,
+FIX-TR-06,El buzón de correo compartido no recibe mensajes externos.,train,fixture_sintetico,
+FIX-TR-07,Necesito instalar el cliente Citrix en este equipo.,train,fixture_sintetico,
+FIX-TR-08,La aplicación de inventario se cierra al exportar un informe.,train,fixture_sintetico,
+FIX-TR-09,Quiero restablecer la contraseña de mi usuario de Active Directory.,train,fixture_sintetico,
+FIX-TR-10,La herramienta de diseño muestra un error de licencia al arrancar.,train,fixture_sintetico,
