@@ -1,121 +1,121 @@
 id,split,texto,etiqueta,revisor,fecha,observaciones
-ZEN-191,test,Complemento de banco,,,,
-ZEN-229,test,Crear carpeta dentro de J: Administración R&D,,,,
-ZEN-249,test,Power BI no proporciona mis informes,,,,
-ZEN-341,test,Mensaje al querer abrir outlook,,,,
-ZEN-585,test,"Por favor, crear buzón compartido.",,,,
-ZEN-586,test,Acceso al buzón compartido,,,,
-ZEN-593,val,Trabajos posteriores a [TICKET ID] - Acceso a archivos,,,,
-ZEN-606,val,Crear buzón compartido,,,,
-ZEN-632,val,Solicitud de dirección de correo compartida,,,,
-ZEN-633,val,Nuevo registro de Okta,,,,
-ZEN-647,test,Acceso al correo del equipo en Outlook,,,,
-ZEN-653,test,Acceso a buzón compartido,,,,
-ZEN-678,val,Bloquear correo de [NAME],,,,
-ZEN-727,val,Reconfigurar [LOCATION] en un teléfono nuevo,,,,
-ZEN-762,test,Solicitar acceso al correo de [NAME],,,,
-ZEN-778,val,[NAME] efectos de Citrix y unidad J en LT,,,,
-ZEN-796,test,Los usuarios no reciben los correos de [NAME],,,,
-ZEN-850,test,Instalación de software,,,,
-ZEN-874,test,Aprobación para acceder al buzón de [NAME],,,,
-ZEN-875,test,Lista de correo sever,,,,
-ZEN-881,test,FALLO al desbloquear BitLocker,,,,
-ZEN-883,val,Rendimiento irregular de Skype,,,,
-ZEN-906,test,Configuración del sistema,,,,
-ZEN-923,test,Error con enlace de formación de cumplimiento,,,,
-ZEN-925,test,Configuración del software Top Ronda 3,,,,
-ZEN-926,val,No puedo acceder a los archivos,,,,
-ZEN-932,val,Solicitud de acceso a recurso compartido de archivos,,,,
-ZEN-949,val,Instalación y permiso para utilizar SID,,,,
-ZEN-951,test,No se reciben correos externos,,,,
-ZEN-954,test,"Por favor, darme permiso para eliminar archivos en la unidad J, INS-ZR, para poder agregar consultas en Access",,,,
-ZEN-986,test,Incorporación de personas,,,,
-ZEN-987,test,INSTALAR ACTUALIZACIÓN DE SICALC,,,,
-ZEN-990,test,instalacion de onedrive,,,,
-ZEN-1007,test,archivos pdf pasan a wordpad y no se pueden leer,,,,
-ZEN-1017,test,Abrir carpeta de archivos de Google Drive,,,,
-ZEN-1025,test,Desactivar dirección de correo: [EMAIL],,,,
-ZEN-1026,val,El calendario de Outlook no se puede ver,,,,
-ZEN-1030,val,Permiso para unidad R,,,,
-ZEN-1045,val,Faltan credenciales de Citrix,,,,
-ZEN-1058,test,Habilitación de carpeta,,,,
-ZEN-1069,test,Instalación de software para registro horario electrónico,,,,
-ZEN-1071,test,Acceso a unidad R para integrante del equipo,,,,
-ZEN-1073,test,Actualización de SICALC,,,,
-ZEN-1077,val,NO FUNCIONA CORREO ELECTRONICO,,,,
-ZEN-1080,val,Problemas con Outlook,,,,
-ZEN-1094,test,Habilitar mi acceso,,,,
-ZEN-1100,test,Instalar programa BarTender,,,,
-ZEN-1161,val,Fallos muy frecuentes del navegador Google Chrome,,,,
-ZEN-1192,val,Instalación de Contaction,,,,
-ZEN-1201,test,Aviso de bloqueo de BitLocker - [NAME],,,,
-ZEN-1231,val,Inicio de sesión de Marker DB Citrix DotNet,,,,
-ZEN-1234,test,Reinstalación de R y RStudio,,,,
-ZEN-1247,val,Faltan correos en Outlook,,,,
-ZEN-1254,val,Error de conexión a unidad J a través de Citrix,,,,
-ZEN-1263,test,Acceso a carpeta de Marketing,,,,
-ZEN-1265,test,Cancelación de usuario y accesos de [NAME],,,,
-ZEN-1266,val,Instalación de Visio,,,,
-ZEN-1274,test,Necesito tener instalado Extech RHT10 Software,,,,
-ZEN-1312,test,RE: Aplicación Field Book,,,,
-ZEN-1314,test,Nuevo usuario - [NAME],,,,
-ZEN-1336,test,No es posible iniciar sesión en Skype,,,,
-ZEN-1347,test,Skype no inicia sesión,,,,
-ZEN-1348,test,No puedo iniciar sesión en Skype,,,,
-ZEN-1356,test,Skype sin acceso,,,,
-ZEN-1399,test,Registrar usuario y comprar equipo - [LOCATION][TICKET ID] - [NAME],,,,
-ZEN-1402,test,Acceso a unidad virtual J:,,,,
-ZEN-1407,val,Cierre de una cuenta de correo electrónico,,,,
-ZEN-1408,test,Crear grupo de AD para [COMPANY] Scandinavia para myHR,,,,
-ZEN-1413,val,Eliminar portátil de AD,,,,
-ZEN-1417,val,Falta [LOCATION] GPO para [LOCATION]/[ADDRESS],,,,
-ZEN-1418,test,Falta un grupo en AD,,,,
-ZEN-1420,test,"Por favor, crear nueva OU West",,,,
-ZEN-1423,test,[TICKET ID] Matrimonio y solicitud de cambio de nombre para: [NAME] ([COMPANY]; [NAME]),,,,
-ZEN-1430,val,[TICKET ID] Configurar cuenta de Windows y servicios adicionales para [NAME] ([COMPANY]; [LOCATION]) (ID de solicitud [TICKET ID]),,,,
-ZEN-1431,test,Unidades de red y permisos,,,,
-ZEN-1436,test,Crear nuevas OU North_America y South_America,,,,
-ZEN-1440,test,Pertenencia a grupo de correo,,,,
-ZEN-1445,val,Urgente: crear cuenta de AD para [NAME],,,,
-ZEN-1591,val,Acceso a carpeta pública,,,,
-ZEN-1607,test,Eliminar usuario [USERNAME],,,,
-ZEN-1640,test,Migración de servidor de archivos [LOCATION] (de [SERVER] a [SERVER]),,,,
-ZEN-1647,test,Se necesita información de la cuenta,,,,
-ZEN-1708,test,No pude abrir archivos del disco corporativo G (directorio UA),,,,
-ZEN-2181,test,No puedo conectar con la carpeta GROUPS,,,,
-ZEN-2549,val,Añadir usuario [COMPANY]up/[USERNAME] para soporte de Leasy,,,,
-ZEN-2802,test,Mal funcionamiento del portátil al eliminar archivos,,,,
-ZEN-2931,test,[SERVER] unidad R:/,,,,
-ZEN-3007,test,Falta conexión con actualizaciones en el sistema [SERVER],,,,
-ZEN-3576,val,Cambio del buzón de mensajes de alertas de Nexthink,,,,
-ZEN-3638,val,Delegación de grupo - [SERVER]-LIMS,,,,
-ZEN-3958,test,Falta conexión con McAfee en el sistema [SERVER],,,,
-ZEN-4140,test,"Cancelación de usuario y accesos de [NAME]. Por favor, cancelar el usuario de [NAME]. ¡Gracias!",,,,
-ZEN-4392,test,NO CONSIGO ACCESO [LOCATION] COMPROBANTES DE PAGOS,,,,
-ZEN-4434,test,Instalación de Power BI PRO,,,,
-ZEN-4622,test,SharePoint no accesible,,,,
-ZEN-5226,test,J:ZR-Muster: restaurar carpetas/archivos,,,,
-ZEN-5254,test,Distribuidor de correo [SERVER]-SFO y [SERVER] M. [NAME],,,,
-ZEN-5332,test,Actualización del paquete Office,,,,
-ZEN-5626,test,Añadir usuario a grupo de AD,,,,
-ZEN-5984,val,"Cancelación de usuario y accesos de [NAME]. Por favor, cancelar el usuario de [NAME] y crear el alias de correo para [NAME] (se adjunta autorización). ¡Gracias!",,,,
-ZEN-6042,val,Instalacion de carpeta J en Red,,,,
-ZEN-6258,test,Acceso a [COMPANY] interno,,,,
-ZEN-6341,val,Creación de un nuevo grupo de distribución en [LOCATION],,,,
-ZEN-6576,val,"Configurar acceso para usar el grupo kes all users. Por favor, configurar para el buzón [EMAIL] el derecho a usar el grupo de distribución de correo all users de [COMPANY]. Remitir el ticket a BEAS. La solicitud está aprobada. [NAME]",,,,
-ZEN-7480,test,Acceso a unidades compartidas de Aardevo,,,,
-ZEN-7962,test,Acceso a igarage denegado,,,,
-ZEN-8957,test,Power BI no consigue publicar,,,,
-ZEN-9128,test,Necesitamos que [NAME] se conecte a la unidad R,,,,
-ZEN-9474,test,Instalación de Power BI,,,,
-ZEN-9554,val,Se necesitan privilegios de RDP,,,,
-ZEN-10095,val,Citrix Receiver tarda mucho en abrirse,,,,
-ZEN-10249,test,SIN ACCESO A [LOCATION] GRUPO J,,,,
-ZEN-10474,test,Cambio de un carácter en el nombre principal de usuario,,,,
-ZEN-10791,test,Puesta en marcha de Crop Manager - sin acceso interno,,,,
-ZEN-11092,val,"Fallo al conectar con las unidades J:, U: y X:",,,,
-ZEN-11403,val,La sincronización de SharePoint no funciona,,,,
-ZEN-11462,test,Habilitar accesos a carpeta de Tesorería,,,,
-ZEN-11562,val,Solicito copia de respaldo del archivo,,,,
-ZEN-14017,test,"Crear nuevo DG en [LOCATION] OU. Por favor, crear un nuevo grupo de distribución en el que pueda añadir y eliminar usuarios en AD. Debe llamarse [SERVER] y la dirección de correo debe ser la misma.",,,,
-ZEN-14256,test,Sin acceso al grupo J,,,,
+ZEN-191,test,Complemento de banco,D,Miguel,2026-11-19,"Propuesta asistida (2026-11-20): El original dice ""Plug in de banco"": se refiere a un complemento de software bancario, no a una cuenta de dominio. Pendiente de confirmación humana en adjudicación."
+ZEN-229,test,Crear carpeta dentro de J: Administración R&D,B,Miguel,2026-11-19,
+ZEN-249,test,Power BI no proporciona mis informes,C,Miguel,2026-11-19,Corrección asistida de D a C: Power BI se agrupa en C según la clasificación de servicios del proyecto. Confirmar en adjudicación.
+ZEN-341,test,Mensaje al querer abrir outlook,C,Miguel,2026-11-19,
+ZEN-585,test,"Por favor, crear buzón compartido.",C,Miguel,2026-11-19,"Corrección asistida de B a C: El buzón compartido es un recurso de correo, no una carpeta compartida. Confirmar en adjudicación."
+ZEN-586,test,Acceso al buzón compartido,C,Miguel,2026-11-19,"Corrección asistida de B a C: El buzón compartido es un recurso de correo, no una carpeta compartida. Confirmar en adjudicación."
+ZEN-593,val,Trabajos posteriores a [TICKET ID] - Acceso a archivos,B,Miguel,2026-11-19,
+ZEN-606,val,Crear buzón compartido,C,Miguel,2026-11-19,"Corrección asistida de B a C: El buzón compartido es un recurso de correo, no una carpeta compartida. Confirmar en adjudicación."
+ZEN-632,val,Solicitud de dirección de correo compartida,C,Miguel,2026-11-19,
+ZEN-633,val,Nuevo registro de Okta,D,Miguel,2026-11-19,Propuesta asistida (2026-11-20): La solicitud identifica Okta; la guía ubica esta aplicación y su registro en software general. Fuente oficial: https://help.okta.com/eu/en-us/content/topics/end-user/ov-setup-windows.htm. Pendiente de confirmación humana en adjudicación.
+ZEN-647,test,Acceso al correo del equipo en Outlook,C,Miguel,2026-11-19,
+ZEN-653,test,Acceso a buzón compartido,C,Miguel,2026-11-19,"Corrección asistida de B a C: El buzón compartido es un recurso de correo, no una carpeta compartida. Confirmar en adjudicación."
+ZEN-678,val,Bloquear correo de [NAME],C,Miguel,2026-11-19,
+ZEN-727,val,Reconfigurar [LOCATION] en un teléfono nuevo,D,Miguel,2026-11-19,
+ZEN-762,test,Solicitar acceso al correo de [NAME],C,Miguel,2026-11-19,
+ZEN-778,val,[NAME] efectos de Citrix y unidad J en LT,,Miguel,2026-11-19,"Pendiente de revisión: Se mencionan Citrix y la unidad J, pero no queda clara la solicitud principal."
+ZEN-796,test,Los usuarios no reciben los correos de [NAME],C,Miguel,2026-11-19,
+ZEN-850,test,Instalación de software,D,Miguel,2026-11-19,
+ZEN-874,test,Aprobación para acceder al buzón de [NAME],C,Miguel,2026-11-19,
+ZEN-875,test,Lista de correo sever,C,Miguel,2026-11-19,
+ZEN-881,test,FALLO al desbloquear BitLocker,D,Miguel,2026-11-19,Propuesta asistida (2026-11-20): BitLocker es una función de cifrado de unidades; su desbloqueo no equivale al bloqueo de una cuenta de usuario. Fuente oficial: https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/. Pendiente de confirmación humana en adjudicación.
+ZEN-883,val,Rendimiento irregular de Skype,C,Miguel,2026-11-19,
+ZEN-906,test,Configuración del sistema,,Miguel,2026-11-19,Pendiente de revisión: No se identifica el sistema ni la configuración solicitada.
+ZEN-923,test,Error con enlace de formación de cumplimiento,,Miguel,2026-11-19,Pendiente de revisión: No se identifica la plataforma a la que pertenece el enlace de formación.
+ZEN-925,test,Configuración del software Top Ronda 3,D,Miguel,2026-11-19,Propuesta asistida (2026-11-20): El texto solicita configurar un software identificado como Top Ronda 3. Pendiente de confirmación humana en adjudicación.
+ZEN-926,val,No puedo acceder a los archivos,B,Miguel,2026-11-19,
+ZEN-932,val,Solicitud de acceso a recurso compartido de archivos,B,Miguel,2026-11-19,
+ZEN-949,val,Instalación y permiso para utilizar SID,D,Miguel,2026-11-19,"Propuesta asistida (2026-11-20): La petición es instalar y habilitar el uso de SID. Se clasifica por la operación de instalación, sin suponer qué desarrolla la sigla. Pendiente de confirmación humana en adjudicación."
+ZEN-951,test,No se reciben correos externos,C,Miguel,2026-11-19,
+ZEN-954,test,"Por favor, darme permiso para eliminar archivos en la unidad J, INS-ZR, para poder agregar consultas en Access",B,Miguel,2026-11-19,
+ZEN-986,test,Incorporación de personas,,Miguel,2026-11-19,Pendiente de revisión: No se indica qué cuentas o servicios requiere la incorporación de personas.
+ZEN-987,test,INSTALAR ACTUALIZACIÓN DE SICALC,D,Miguel,2026-11-19,
+ZEN-990,test,instalacion de onedrive,C,Miguel,2026-11-19,
+ZEN-1007,test,archivos pdf pasan a wordpad y no se pueden leer,D,Miguel,2026-11-19,Corrección asistida de B a D: El problema describe la apertura de PDF con WordPad; afecta aplicaciones y asociaciones de archivos. Confirmar en adjudicación.
+ZEN-1017,test,Abrir carpeta de archivos de Google Drive,B,Miguel,2026-11-19,
+ZEN-1025,test,Desactivar dirección de correo: [EMAIL],C,Miguel,2026-11-19,
+ZEN-1026,val,El calendario de Outlook no se puede ver,C,Miguel,2026-11-19,
+ZEN-1030,val,Permiso para unidad R,B,Miguel,2026-11-19,"Propuesta asistida (2026-11-20): El permiso solicitado corresponde a la unidad R, un recurso de archivos. Pendiente de confirmación humana en adjudicación."
+ZEN-1045,val,Faltan credenciales de Citrix,D,Miguel,2026-11-19,"Corrección asistida de A a D: El acceso o las credenciales corresponden a Citrix, una aplicación específica. Confirmar en adjudicación."
+ZEN-1058,test,Habilitación de carpeta,B,Miguel,2026-11-19,
+ZEN-1069,test,Instalación de software para registro horario electrónico,D,Miguel,2026-11-19,Propuesta asistida (2026-11-20): Se solicita instalar software para el registro horario electrónico. Pendiente de confirmación humana en adjudicación.
+ZEN-1071,test,Acceso a unidad R para integrante del equipo,B,Miguel,2026-11-19,Propuesta asistida (2026-11-20): El objeto de la solicitud es dar acceso a la unidad R. Pendiente de confirmación humana en adjudicación.
+ZEN-1073,test,Actualización de SICALC,D,Miguel,2026-11-19,Propuesta asistida (2026-11-20): La solicitud se refiere a actualizar el programa SICALC. Pendiente de confirmación humana en adjudicación.
+ZEN-1077,val,NO FUNCIONA CORREO ELECTRONICO,C,Miguel,2026-11-19,
+ZEN-1080,val,Problemas con Outlook,C,Miguel,2026-11-19,
+ZEN-1094,test,Habilitar mi acceso,,Miguel,2026-11-19,"Pendiente de revisión: No se especifica a qué cuenta, carpeta o aplicación se solicita acceso."
+ZEN-1100,test,Instalar programa BarTender,D,Miguel,2026-11-19,
+ZEN-1161,val,Fallos muy frecuentes del navegador Google Chrome,D,Miguel,2026-11-19,"Propuesta asistida (2026-11-20): El fallo afecta al navegador Google Chrome, una aplicación. Pendiente de confirmación humana en adjudicación."
+ZEN-1192,val,Instalación de Contaction,D,Miguel,2026-11-19,
+ZEN-1201,test,Aviso de bloqueo de BitLocker - [NAME],D,Miguel,2026-11-19,"Propuesta asistida (2026-11-20): El aviso se refiere al bloqueo de BitLocker y al acceso a una unidad cifrada, no al bloqueo de identidad. Fuente oficial: https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/. Pendiente de confirmación humana en adjudicación."
+ZEN-1231,val,Inicio de sesión de Marker DB Citrix DotNet,D,Miguel,2026-11-19,"Corrección asistida de A a D: El acceso o las credenciales corresponden a Citrix, una aplicación específica. Confirmar en adjudicación."
+ZEN-1234,test,Reinstalación de R y RStudio,D,Miguel,2026-11-19,
+ZEN-1247,val,Faltan correos en Outlook,C,Miguel,2026-11-19,
+ZEN-1254,val,Error de conexión a unidad J a través de Citrix,B,Miguel,2026-11-19,Propuesta asistida (2026-11-20): El recurso al que no se puede acceder es la unidad J; Citrix aparece como medio de acceso. No se infiere la causa técnica. Pendiente de confirmación humana en adjudicación.
+ZEN-1263,test,Acceso a carpeta de Marketing,B,Miguel,2026-11-19,
+ZEN-1265,test,Cancelación de usuario y accesos de [NAME],A,Miguel,2026-11-19,
+ZEN-1266,val,Instalación de Visio,C,Miguel,2026-11-19,Corrección asistida de D a C: Visio se incluye en el servicio Office de la categoría C. Confirmar en adjudicación.
+ZEN-1274,test,Necesito tener instalado Extech RHT10 Software,D,Miguel,2026-11-19,
+ZEN-1312,test,RE: Aplicación Field Book,D,Miguel,2026-11-19,
+ZEN-1314,test,Nuevo usuario - [NAME],A,Miguel,2026-11-19,
+ZEN-1336,test,No es posible iniciar sesión en Skype,C,Miguel,2026-11-19,
+ZEN-1347,test,Skype no inicia sesión,C,Miguel,2026-11-19,
+ZEN-1348,test,No puedo iniciar sesión en Skype,C,Miguel,2026-11-19,
+ZEN-1356,test,Skype sin acceso,C,Miguel,2026-11-19,
+ZEN-1399,test,Registrar usuario y comprar equipo - [LOCATION][TICKET ID] - [NAME],A,Miguel,2026-11-19,
+ZEN-1402,test,Acceso a unidad virtual J:,B,Miguel,2026-11-19,Corrección asistida de A a B: La unidad J es un recurso de archivos compartidos; el acceso no corresponde a una cuenta de dominio. Confirmar en adjudicación.
+ZEN-1407,val,Cierre de una cuenta de correo electrónico,C,Miguel,2026-11-19,
+ZEN-1408,test,Crear grupo de AD para [COMPANY] Scandinavia para myHR,A,Miguel,2026-11-19,Propuesta asistida (2026-11-20): Se solicita crear un grupo explícitamente identificado como Active Directory. Pendiente de confirmación humana en adjudicación.
+ZEN-1413,val,Eliminar portátil de AD,A,Miguel,2026-11-19,"Propuesta asistida (2026-11-20): La acción es retirar el objeto de un portátil de AD, no reparar su hardware. Pendiente de confirmación humana en adjudicación."
+ZEN-1417,val,Falta [LOCATION] GPO para [LOCATION]/[ADDRESS],A,Miguel,2026-11-19,Propuesta asistida (2026-11-20): GPO significa objeto de directiva de grupo; la solicitud se enruta a administración del dominio. La ubicación concreta sigue anonimizada. Fuente oficial: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview. Pendiente de confirmación humana en adjudicación.
+ZEN-1418,test,Falta un grupo en AD,A,Miguel,2026-11-19,Propuesta asistida (2026-11-20): El texto identifica un grupo ausente en Active Directory. Pendiente de confirmación humana en adjudicación.
+ZEN-1420,test,"Por favor, crear nueva OU West",A,Miguel,2026-11-19,Propuesta asistida (2026-11-20): OU significa unidad organizativa; su creación corresponde a la administración del directorio. Fuente oficial: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview. Pendiente de confirmación humana en adjudicación.
+ZEN-1423,test,[TICKET ID] Matrimonio y solicitud de cambio de nombre para: [NAME] ([COMPANY]; [NAME]),A,Miguel,2026-11-19,Propuesta asistida (2026-11-20): La solicitud cambia el nombre de una persona identificada en el ticket; el objeto principal es su identidad de usuario. Pendiente de confirmación humana en adjudicación.
+ZEN-1430,val,[TICKET ID] Configurar cuenta de Windows y servicios adicionales para [NAME] ([COMPANY]; [LOCATION]) (ID de solicitud [TICKET ID]),A,Miguel,2026-11-19,Propuesta asistida (2026-11-20): La petición principal es configurar una cuenta de Windows; los servicios adicionales son secundarios. Pendiente de confirmación humana en adjudicación.
+ZEN-1431,test,Unidades de red y permisos,B,Miguel,2026-11-19,"Propuesta asistida (2026-11-20): Se mencionan unidades de red y sus permisos, dentro del alcance de archivos compartidos. Pendiente de confirmación humana en adjudicación."
+ZEN-1436,test,Crear nuevas OU North_America y South_America,A,Miguel,2026-11-19,"Propuesta asistida (2026-11-20): Se pide crear unidades organizativas, que son contenedores del directorio. Fuente oficial: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview. Pendiente de confirmación humana en adjudicación."
+ZEN-1440,test,Pertenencia a grupo de correo,C,Miguel,2026-11-19,
+ZEN-1445,val,Urgente: crear cuenta de AD para [NAME],A,Miguel,2026-11-19,
+ZEN-1591,val,Acceso a carpeta pública,B,Miguel,2026-11-19,
+ZEN-1607,test,Eliminar usuario [USERNAME],A,Miguel,2026-11-19,
+ZEN-1640,test,Migración de servidor de archivos [LOCATION] (de [SERVER] a [SERVER]),B,Miguel,2026-11-19,
+ZEN-1647,test,Se necesita información de la cuenta,A,Miguel,2026-11-19,
+ZEN-1708,test,No pude abrir archivos del disco corporativo G (directorio UA),B,Miguel,2026-11-19,
+ZEN-2181,test,No puedo conectar con la carpeta GROUPS,B,Miguel,2026-11-19,
+ZEN-2549,val,Añadir usuario [COMPANY]up/[USERNAME] para soporte de Leasy,A,Miguel,2026-11-19,
+ZEN-2802,test,Mal funcionamiento del portátil al eliminar archivos,B,Miguel,2026-11-19,
+ZEN-2931,test,[SERVER] unidad R:/,B,Miguel,2026-11-19,"Propuesta asistida (2026-11-20): Aunque falta describir la operación, el recurso está identificado como la unidad R de un servidor. La categoría clasifica el servicio, no la causa. Pendiente de confirmación humana en adjudicación."
+ZEN-3007,test,Falta conexión con actualizaciones en el sistema [SERVER],D,Miguel,2026-11-19,
+ZEN-3576,val,Cambio del buzón de mensajes de alertas de Nexthink,,Miguel,2026-11-19,Pendiente de revisión: Confirmar si el cambio corresponde al buzón de correo o a la configuración de alertas de Nexthink.
+ZEN-3638,val,Delegación de grupo - [SERVER]-LIMS,,Miguel,2026-11-19,Pendiente de revisión: No se identifica con claridad el servicio al que pertenece el grupo LIMS.
+ZEN-3958,test,Falta conexión con McAfee en el sistema [SERVER],D,Miguel,2026-11-19,
+ZEN-4140,test,"Cancelación de usuario y accesos de [NAME]. Por favor, cancelar el usuario de [NAME]. ¡Gracias!",A,Miguel,2026-11-19,Propuesta asistida (2026-11-20): La solicitud cancela una cuenta de usuario y sus accesos. Pendiente de confirmación humana en adjudicación.
+ZEN-4392,test,NO CONSIGO ACCESO [LOCATION] COMPROBANTES DE PAGOS,,Miguel,2026-11-19,Pendiente de revisión: La anonimización y el texto breve no permiten identificar con claridad el recurso de pagos.
+ZEN-4434,test,Instalación de Power BI PRO,C,Miguel,2026-11-19,Corrección asistida de D a C: Power BI se agrupa en C según la clasificación de servicios del proyecto. Confirmar en adjudicación.
+ZEN-4622,test,SharePoint no accesible,D,Miguel,2026-11-19,
+ZEN-5226,test,J:ZR-Muster: restaurar carpetas/archivos,B,Miguel,2026-11-19,
+ZEN-5254,test,Distribuidor de correo [SERVER]-SFO y [SERVER] M. [NAME],C,Miguel,2026-11-19,
+ZEN-5332,test,Actualización del paquete Office,C,Miguel,2026-11-19,
+ZEN-5626,test,Añadir usuario a grupo de AD,A,Miguel,2026-11-19,
+ZEN-5984,val,"Cancelación de usuario y accesos de [NAME]. Por favor, cancelar el usuario de [NAME] y crear el alias de correo para [NAME] (se adjunta autorización). ¡Gracias!",A,Miguel,2026-11-19,Propuesta asistida (2026-11-20): La operación principal es cancelar el usuario; la creación del alias de correo acompaña su baja. Confirmar este criterio para la solicitud multicausa. Pendiente de confirmación humana en adjudicación.
+ZEN-6042,val,Instalacion de carpeta J en Red,B,Miguel,2026-11-19,"Propuesta asistida (2026-11-20): La instalación de una carpeta J en red se interpreta como configuración de una unidad o carpeta compartida, no como instalación de una aplicación. Pendiente de confirmación humana en adjudicación."
+ZEN-6258,test,Acceso a [COMPANY] interno,,Miguel,2026-11-19,Pendiente de revisión: No se especifica qué recurso interno requiere acceso.
+ZEN-6341,val,Creación de un nuevo grupo de distribución en [LOCATION],C,Miguel,2026-11-19,"Propuesta asistida (2026-11-20): El objeto es un grupo de distribución para correo. No se menciona administración explícita de AD, a diferencia de ZEN-14017. Fuente oficial: https://learn.microsoft.com/en-us/microsoft-365/admin/setup/create-distribution-lists?view=o365-worldwide. Pendiente de confirmación humana en adjudicación."
+ZEN-6576,val,"Configurar acceso para usar el grupo kes all users. Por favor, configurar para el buzón [EMAIL] el derecho a usar el grupo de distribución de correo all users de [COMPANY]. Remitir el ticket a BEAS. La solicitud está aprobada. [NAME]",C,Miguel,2026-11-19,"Propuesta asistida (2026-11-20): La operación permite a un buzón usar un grupo de distribución de correo; se clasifica por el servicio de correo, no por la palabra permiso. Fuente oficial: https://learn.microsoft.com/en-us/microsoft-365/admin/setup/create-distribution-lists?view=o365-worldwide. Pendiente de confirmación humana en adjudicación."
+ZEN-7480,test,Acceso a unidades compartidas de Aardevo,B,Miguel,2026-11-19,
+ZEN-7962,test,Acceso a igarage denegado,,Miguel,2026-11-19,Pendiente de revisión: No se describe qué recurso es igarage ni el tipo de acceso denegado.
+ZEN-8957,test,Power BI no consigue publicar,C,Miguel,2026-11-19,Corrección asistida de D a C: Power BI se agrupa en C según la clasificación de servicios del proyecto. Confirmar en adjudicación.
+ZEN-9128,test,Necesitamos que [NAME] se conecte a la unidad R,B,Miguel,2026-11-19,"Propuesta asistida (2026-11-20): Se solicita conectar a una persona con la unidad R, un recurso compartido de archivos. Pendiente de confirmación humana en adjudicación."
+ZEN-9474,test,Instalación de Power BI,C,Miguel,2026-11-19,Corrección asistida de D a C: Power BI se agrupa en C según la clasificación de servicios del proyecto. Confirmar en adjudicación.
+ZEN-9554,val,Se necesitan privilegios de RDP,A,Miguel,2026-11-19,"Propuesta asistida (2026-11-20): Se solicitan privilegios de inicio de sesión remoto mediante RDP, es decir, derechos de acceso del usuario. Fuente oficial: https://learn.microsoft.com/en-us/troubleshoot/windows-server/remote/troubleshooting-access-denied-and-user-not-authorized-rds-issues. Pendiente de confirmación humana en adjudicación."
+ZEN-10095,val,Citrix Receiver tarda mucho en abrirse,D,Miguel,2026-11-19,Propuesta asistida (2026-11-20): La lentitud afecta a la aplicación Citrix Receiver. Pendiente de confirmación humana en adjudicación.
+ZEN-10249,test,SIN ACCESO A [LOCATION] GRUPO J,,Miguel,2026-11-19,Pendiente de revisión: Confirmar si grupo J se refiere a una unidad compartida o a un grupo de usuarios.
+ZEN-10474,test,Cambio de un carácter en el nombre principal de usuario,A,Miguel,2026-11-19,Propuesta asistida (2026-11-20): El nombre principal de usuario (UPN) es un identificador de cuenta; se solicita cambiar uno de sus caracteres. Fuente oficial: https://learn.microsoft.com/entra/identity/hybrid/connect/howto-troubleshoot-upn-changes. Pendiente de confirmación humana en adjudicación.
+ZEN-10791,test,Puesta en marcha de Crop Manager - sin acceso interno,,Miguel,2026-11-19,Pendiente de revisión: No se especifica qué recurso o permiso interno de Crop Manager impide el acceso.
+ZEN-11092,val,"Fallo al conectar con las unidades J:, U: y X:",B,Miguel,2026-11-19,"Propuesta asistida (2026-11-20): El error impide conectarse a las unidades J, U y X; el servicio descrito es archivos compartidos. Pendiente de confirmación humana en adjudicación."
+ZEN-11403,val,La sincronización de SharePoint no funciona,D,Miguel,2026-11-19,
+ZEN-11462,test,Habilitar accesos a carpeta de Tesorería,B,Miguel,2026-11-19,
+ZEN-11562,val,Solicito copia de respaldo del archivo,B,Miguel,2026-11-19,
+ZEN-14017,test,"Crear nuevo DG en [LOCATION] OU. Por favor, crear un nuevo grupo de distribución en el que pueda añadir y eliminar usuarios en AD. Debe llamarse [SERVER] y la dirección de correo debe ser la misma.",A,Miguel,2026-11-19,"Propuesta asistida (2026-11-20): Aunque el grupo tendrá correo, la solicitud pide expresamente crear el grupo en una OU y gestionar usuarios en AD. Fuente oficial: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview. Pendiente de confirmación humana en adjudicación."
+ZEN-14256,test,Sin acceso al grupo J,,Miguel,2026-11-19,Pendiente de revisión: Confirmar si grupo J se refiere a una unidad compartida o a un grupo de usuarios.
