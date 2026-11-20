@@ -1,0 +1,71 @@
+{
+  "config_sha256": "998e005160b3b91e90521eb7eeb10f32b678b2fe901d11cd2be7ff9e641f514d",
+  "prompt_version": "ticket_service_es_v1",
+  "teacher_model": "Qwen/Qwen2.5-3B-Instruct",
+  "gguf_revision": "7dabda4d13d513e3e842b20f0d435c732f172cbe",
+  "gguf_sha256": "2c63dde5f2c9ab1fd64d47dee2d34dade6ba9ff62442d1d20b5342310c982081",
+  "quantization": "Q5_K_M",
+  "label_order": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "temperature": 2.0,
+  "score_type": "raw_next_token_logits",
+  "inputs": {
+    "train": {
+      "rows": 200,
+      "csv_sha256_at_start": "d6eee7a977bb1168590beef4e85d1f61f71e60978ef3d04c7a1ae897f7199e8b",
+      "text_fingerprint_sha256": "5d730f7fb9c55ec45a9f959d3cd09a966f6eeae0dd0f3134b8f2c80b79e2255e"
+    },
+    "val": {
+      "rows": 40,
+      "csv_sha256_at_start": "2a2bdf987bf4229306b6b5c6439ff53feb617edcbfb803e72a5459ca0237f7eb",
+      "text_fingerprint_sha256": "4a3bce705af3f1f5385db2ff1035dfcd0178b763e0145d821b9bf6faaa100147"
+    }
+  },
+  "dataset_version_at_start": "1.0.0-prepared",
+  "environment": {
+    "python": "3.12.14",
+    "os": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+    "llama-cpp-python": "0.3.19",
+    "numpy": "2.5.5"
+  },
+  "status": "frozen",
+  "started_at_utc": "2026-11-20T16:23:49+00:00",
+  "frozen_at_utc": "2026-11-20T16:28:51+00:00",
+  "context_verified_rows": 240,
+  "label_token_ids": {
+    "A": 32,
+    "B": 33,
+    "C": 34,
+    "D": 35
+  },
+  "counts": {
+    "train": 200,
+    "val": 40
+  },
+  "failures_logged": 0,
+  "setup_seconds": 13.331,
+  "scoring_seconds": 284.184,
+  "files": {
+    "teacher_outputs.csv": {
+      "sha256": "3b35566b7e06b114e1c60e8e2748b1e23f6b65275b8b326a501cef9039e879d5",
+      "bytes": 50374
+    },
+    "validation_outputs.csv": {
+      "sha256": "29d6ad23594802cb8d5b060be0e67762d0d67179706d2be006d452522ebaa760",
+      "bytes": 10082
+    },
+    "inference_trace.csv": {
+      "sha256": "cba9e90e9fd936b5680daf99a184f975c38eb4f7f431fade31139cf2cd149c8e",
+      "bytes": 7505
+    },
+    "teacher_failures.csv": {
+      "sha256": "6fcacc97e73537599b9bc74fa92671ffd5694929981b06d324d8a1d41c5d8e85",
+      "bytes": 43
+    }
+  }
+}

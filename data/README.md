@@ -82,8 +82,12 @@ py -X utf8 scripts/apply_team_review.py
 py -X utf8 scripts/validate_dataset.py --require-team-review
 ```
 
-Actualmente el segundo comando debe fallar: nadie ha completado las revisiones.
-Ese resultado distingue preparación automática de aceptación humana. Tras el
-cierre se impide reconstruir encima del dataset aprobado; los cambios requieren
-una nueva versión. Esta entrega no incluye profesor, entrenamiento, métricas de
-modelos, demo ni el notebook completo: corresponden a otros bloques.
+Actualmente el segundo comando indica que la revisión está pendiente. Tras el
+cierre se impide reconstruir encima del dataset aprobado. Los cambios requieren
+una nueva versión.
+
+Las salidas de Qwen se guardan por separado en `results/teacher/` y se enlazan
+por ID y hash de texto. Los campos docentes vacíos y los controles de este
+directorio corresponden al paquete base de datos. La referencia para validar y
+probar los modelos quedará fijada al aplicar la doble revisión humana.
+[Método, resultados docentes y contrato de entrenamiento](../docs/profesor.md).
