@@ -1,0 +1,5 @@
+experimento,modelo,split,referencia,status,n,aciertos,accuracy,f1_macro,f1_A,f1_B,f1_C,f1_D
+E0,TF-IDF + LR,val,provisional_source_labels,evaluated,40,26,0.65,0.645814,0.666667,0.571429,0.7,0.645161
+E1,Profesor Qwen 3B,val,provisional_source_labels,evaluated,40,30,0.75,0.750525,0.666667,0.823529,0.761905,0.75
+E2,Estudiante A - duro,val,provisional_source_labels,evaluated,40,29,0.725,0.723181,0.7,0.736842,0.705882,0.75
+E3,Estudiante B - KD,val,provisional_source_labels,evaluated,40,28,0.7,0.695933,0.777778,0.666667,0.625,0.714286

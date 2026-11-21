@@ -1,0 +1,290 @@
+{
+  "split": "val",
+  "reference_status": "provisional_source_labels",
+  "eval_csv_sha256": "2a2bdf987bf4229306b6b5c6439ff53feb617edcbfb803e72a5459ca0237f7eb",
+  "checkpoints": {
+    "hard": "D:\\GITHUB\\SI_PY_02\\Proyecto02SI\\models\\student_provisional\\student_hard",
+    "kd": "D:\\GITHUB\\SI_PY_02\\Proyecto02SI\\models\\student_provisional\\student_kd",
+    "baseline_tfidf": "D:\\GITHUB\\SI_PY_02\\Proyecto02SI\\models\\tfidf_baseline.joblib"
+  },
+  "categories": {
+    "A": {
+      "source_label": "Active Directory",
+      "name_es": "Identidad y cuentas de dominio"
+    },
+    "B": {
+      "source_label": "Fileservice",
+      "name_es": "Archivos y carpetas compartidas"
+    },
+    "C": {
+      "source_label": "O365",
+      "name_es": "Correo y colaboración Microsoft 365"
+    },
+    "D": {
+      "source_label": "Software",
+      "name_es": "Software y aplicaciones generales"
+    }
+  },
+  "environment": {
+    "utc": "2026-11-20T22:32:41.538035+00:00",
+    "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "torch": "2.11.0",
+      "numpy": "2.3.5",
+      "scikit-learn": "1.9.1",
+      "transformers": "4.57.6",
+      "gradio": null,
+      "PyYAML": "6.0.3"
+    }
+  },
+  "models": {
+    "E0": {
+      "modelo": "TF-IDF + LR",
+      "status": "evaluated",
+      "count": 40,
+      "correct": 26,
+      "accuracy": 0.65,
+      "f1_macro": 0.6458141321044547,
+      "per_class": {
+        "A": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 10
+        },
+        "B": {
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1": 0.5714285714285714,
+          "support": 10
+        },
+        "C": {
+          "precision": 0.7,
+          "recall": 0.7,
+          "f1": 0.7,
+          "support": 10
+        },
+        "D": {
+          "precision": 0.47619047619047616,
+          "recall": 1.0,
+          "f1": 0.6451612903225806,
+          "support": 10
+        }
+      },
+      "confusion_matrix": [
+        [
+          5,
+          0,
+          3,
+          2
+        ],
+        [
+          0,
+          4,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          7,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          10
+        ]
+      ]
+    },
+    "E1": {
+      "modelo": "Profesor Qwen 3B",
+      "status": "evaluated",
+      "count": 40,
+      "correct": 30,
+      "accuracy": 0.75,
+      "f1_macro": 0.7505252100840336,
+      "per_class": {
+        "A": {
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1": 0.6666666666666666,
+          "support": 10
+        },
+        "B": {
+          "precision": 1.0,
+          "recall": 0.7,
+          "f1": 0.8235294117647058,
+          "support": 10
+        },
+        "C": {
+          "precision": 0.7272727272727273,
+          "recall": 0.8,
+          "f1": 0.7619047619047619,
+          "support": 10
+        },
+        "D": {
+          "precision": 0.6428571428571429,
+          "recall": 0.9,
+          "f1": 0.75,
+          "support": 10
+        }
+      },
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          3,
+          1
+        ],
+        [
+          1,
+          7,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          8,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          9
+        ]
+      ]
+    },
+    "E2": {
+      "modelo": "Estudiante A - duro",
+      "status": "evaluated",
+      "count": 40,
+      "correct": 29,
+      "accuracy": 0.725,
+      "f1_macro": 0.7231811145510836,
+      "per_class": {
+        "A": {
+          "precision": 0.7,
+          "recall": 0.7,
+          "f1": 0.7,
+          "support": 10
+        },
+        "B": {
+          "precision": 0.7777777777777778,
+          "recall": 0.7,
+          "f1": 0.7368421052631579,
+          "support": 10
+        },
+        "C": {
+          "precision": 0.8571428571428571,
+          "recall": 0.6,
+          "f1": 0.7058823529411765,
+          "support": 10
+        },
+        "D": {
+          "precision": 0.6428571428571429,
+          "recall": 0.9,
+          "f1": 0.75,
+          "support": 10
+        }
+      },
+      "confusion_matrix": [
+        [
+          7,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          7,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          6,
+          3
+        ],
+        [
+          1,
+          0,
+          0,
+          9
+        ]
+      ]
+    },
+    "E3": {
+      "modelo": "Estudiante B - KD",
+      "status": "evaluated",
+      "count": 40,
+      "correct": 28,
+      "accuracy": 0.7,
+      "f1_macro": 0.6959325396825398,
+      "per_class": {
+        "A": {
+          "precision": 0.875,
+          "recall": 0.7,
+          "f1": 0.7777777777777778,
+          "support": 10
+        },
+        "B": {
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1": 0.6666666666666666,
+          "support": 10
+        },
+        "C": {
+          "precision": 0.8333333333333334,
+          "recall": 0.5,
+          "f1": 0.625,
+          "support": 10
+        },
+        "D": {
+          "precision": 0.5555555555555556,
+          "recall": 1.0,
+          "f1": 0.7142857142857143,
+          "support": 10
+        }
+      },
+      "confusion_matrix": [
+        [
+          7,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          6,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          5,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          10
+        ]
+      ]
+    }
+  },
+  "hard_vs_kd_discrepancies_count": 4,
+  "hard_vs_kd_discrepancy_ids": [
+    "ZEN-727",
+    "ZEN-926",
+    "ZEN-1026",
+    "ZEN-1030"
+  ]
+}
