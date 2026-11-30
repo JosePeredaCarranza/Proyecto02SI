@@ -1,0 +1,5 @@
+experimento,modelo,split,referencia,status,n,aciertos,accuracy,f1_macro,f1_A,f1_B,f1_C,f1_D
+E0,TF-IDF + LR,test,zenodo_original_manual_labels,evaluated,80,49,0.6125,0.607064,0.645161,0.666667,0.484848,0.631579
+E1,Profesor Qwen 3B,test,zenodo_original_manual_labels,evaluated,80,59,0.7375,0.739035,0.789474,0.85,0.65,0.666667
+E2,Estudiante A - duro,test,zenodo_original_manual_labels,evaluated,80,46,0.575,0.563815,0.585366,0.55,0.424242,0.695652
+E3,Estudiante B - KD,test,zenodo_original_manual_labels,evaluated,80,43,0.5375,0.516621,0.628571,0.564103,0.266667,0.607143

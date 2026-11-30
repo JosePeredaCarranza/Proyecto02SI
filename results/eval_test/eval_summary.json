@@ -1,0 +1,298 @@
+{
+  "split": "test",
+  "reference_status": "zenodo_original_manual_labels",
+  "eval_csv_sha256": "f98fc99b573312b74772f1119a8d00c980d171c94567a75b17388ae18a2094e2",
+  "checkpoints": {
+    "hard": "C:\\Users\\USER\\OneDrive\\Documentos\\ChatGPT\\ProyectoSI\\models\\student_provisional\\student_hard",
+    "kd": "C:\\Users\\USER\\OneDrive\\Documentos\\ChatGPT\\ProyectoSI\\models\\student_provisional\\student_kd",
+    "baseline_tfidf": "C:\\Users\\USER\\OneDrive\\Documentos\\ChatGPT\\ProyectoSI\\tmp\\pe2-final-8ecd7b2\\models\\tfidf_baseline.joblib"
+  },
+  "categories": {
+    "A": {
+      "source_label": "Active Directory",
+      "name_es": "Identidad y cuentas de dominio"
+    },
+    "B": {
+      "source_label": "Fileservice",
+      "name_es": "Archivos y carpetas compartidas"
+    },
+    "C": {
+      "source_label": "O365",
+      "name_es": "Correo y colaboración Microsoft 365"
+    },
+    "D": {
+      "source_label": "Software",
+      "name_es": "Software y aplicaciones generales"
+    }
+  },
+  "environment": {
+    "utc": "2026-11-30T01:51:35.491093+00:00",
+    "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "torch": "2.11.0",
+      "numpy": "2.3.5",
+      "scikit-learn": "1.8.0",
+      "transformers": "4.57.6",
+      "gradio": null,
+      "PyYAML": "6.0.3"
+    }
+  },
+  "models": {
+    "E0": {
+      "modelo": "TF-IDF + LR",
+      "status": "evaluated",
+      "count": 80,
+      "correct": 49,
+      "accuracy": 0.6125,
+      "f1_macro": 0.6070638473015383,
+      "per_class": {
+        "A": {
+          "precision": 0.9090909090909091,
+          "recall": 0.5,
+          "f1": 0.6451612903225806,
+          "support": 20
+        },
+        "B": {
+          "precision": 0.6842105263157895,
+          "recall": 0.65,
+          "f1": 0.6666666666666666,
+          "support": 20
+        },
+        "C": {
+          "precision": 0.6153846153846154,
+          "recall": 0.4,
+          "f1": 0.48484848484848486,
+          "support": 20
+        },
+        "D": {
+          "precision": 0.4864864864864865,
+          "recall": 0.9,
+          "f1": 0.631578947368421,
+          "support": 20
+        }
+      },
+      "confusion_matrix": [
+        [
+          10,
+          3,
+          3,
+          4
+        ],
+        [
+          0,
+          13,
+          2,
+          5
+        ],
+        [
+          0,
+          2,
+          8,
+          10
+        ],
+        [
+          1,
+          1,
+          0,
+          18
+        ]
+      ]
+    },
+    "E1": {
+      "modelo": "Profesor Qwen 3B",
+      "status": "evaluated",
+      "count": 80,
+      "correct": 59,
+      "accuracy": 0.7375,
+      "f1_macro": 0.7390350877192982,
+      "per_class": {
+        "A": {
+          "precision": 0.8333333333333334,
+          "recall": 0.75,
+          "f1": 0.7894736842105263,
+          "support": 20
+        },
+        "B": {
+          "precision": 0.85,
+          "recall": 0.85,
+          "f1": 0.85,
+          "support": 20
+        },
+        "C": {
+          "precision": 0.65,
+          "recall": 0.65,
+          "f1": 0.65,
+          "support": 20
+        },
+        "D": {
+          "precision": 0.6363636363636364,
+          "recall": 0.7,
+          "f1": 0.6666666666666666,
+          "support": 20
+        }
+      },
+      "confusion_matrix": [
+        [
+          15,
+          2,
+          3,
+          0
+        ],
+        [
+          0,
+          17,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          13,
+          6
+        ],
+        [
+          3,
+          0,
+          3,
+          14
+        ]
+      ]
+    },
+    "E2": {
+      "modelo": "Estudiante A - duro",
+      "status": "evaluated",
+      "count": 80,
+      "correct": 46,
+      "accuracy": 0.575,
+      "f1_macro": 0.5638151129535011,
+      "per_class": {
+        "A": {
+          "precision": 0.5714285714285714,
+          "recall": 0.6,
+          "f1": 0.5853658536585366,
+          "support": 20
+        },
+        "B": {
+          "precision": 0.55,
+          "recall": 0.55,
+          "f1": 0.55,
+          "support": 20
+        },
+        "C": {
+          "precision": 0.5384615384615384,
+          "recall": 0.35,
+          "f1": 0.42424242424242425,
+          "support": 20
+        },
+        "D": {
+          "precision": 0.6153846153846154,
+          "recall": 0.8,
+          "f1": 0.6956521739130435,
+          "support": 20
+        }
+      },
+      "confusion_matrix": [
+        [
+          12,
+          3,
+          3,
+          2
+        ],
+        [
+          6,
+          11,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          7,
+          6
+        ],
+        [
+          0,
+          2,
+          2,
+          16
+        ]
+      ]
+    },
+    "E3": {
+      "modelo": "Estudiante B - KD",
+      "status": "evaluated",
+      "count": 80,
+      "correct": 43,
+      "accuracy": 0.5375,
+      "f1_macro": 0.5166208791208791,
+      "per_class": {
+        "A": {
+          "precision": 0.7333333333333333,
+          "recall": 0.55,
+          "f1": 0.6285714285714286,
+          "support": 20
+        },
+        "B": {
+          "precision": 0.5789473684210527,
+          "recall": 0.55,
+          "f1": 0.5641025641025641,
+          "support": 20
+        },
+        "C": {
+          "precision": 0.4,
+          "recall": 0.2,
+          "f1": 0.26666666666666666,
+          "support": 20
+        },
+        "D": {
+          "precision": 0.4722222222222222,
+          "recall": 0.85,
+          "f1": 0.6071428571428571,
+          "support": 20
+        }
+      },
+      "confusion_matrix": [
+        [
+          11,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          11,
+          1,
+          5
+        ],
+        [
+          1,
+          4,
+          4,
+          11
+        ],
+        [
+          0,
+          1,
+          2,
+          17
+        ]
+      ]
+    }
+  },
+  "hard_vs_kd_discrepancies_count": 12,
+  "hard_vs_kd_discrepancy_ids": [
+    "ZEN-341",
+    "ZEN-796",
+    "ZEN-874",
+    "ZEN-986",
+    "ZEN-1336",
+    "ZEN-1347",
+    "ZEN-1348",
+    "ZEN-1708",
+    "ZEN-2802",
+    "ZEN-3007",
+    "ZEN-3958",
+    "ZEN-10249"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "config_sha256": "998e005160b3b91e90521eb7eeb10f32b678b2fe901d11cd2be7ff9e641f514d",
+  "prompt_version": "ticket_service_es_v1",
+  "teacher_model": "Qwen/Qwen2.5-3B-Instruct",
+  "gguf_revision": "7dabda4d13d513e3e842b20f0d435c732f172cbe",
+  "gguf_sha256": "2c63dde5f2c9ab1fd64d47dee2d34dade6ba9ff62442d1d20b5342310c982081",
+  "quantization": "Q5_K_M",
+  "label_order": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "temperature": 2.0,
+  "score_type": "raw_next_token_logits",
+  "inputs": {
+    "test": {
+      "rows": 80,
+      "csv_sha256_at_start": "f98fc99b573312b74772f1119a8d00c980d171c94567a75b17388ae18a2094e2",
+      "text_fingerprint_sha256": "5d76f19ca107f9f273090ac52bcf307704c208923bd239f05855b50c8ef3a28d"
+    }
+  },
+  "dataset_version_at_start": "1.0.0-prepared",
+  "environment": {
+    "python": "3.13.5",
+    "os": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+    "llama-cpp-python": "0.3.19",
+    "numpy": "2.5.5"
+  },
+  "status": "frozen",
+  "started_at_utc": "2026-11-30T01:48:53+00:00",
+  "frozen_at_utc": "2026-11-30T01:50:42+00:00",
+  "context_verified_rows": 80,
+  "label_token_ids": {
+    "A": 32,
+    "B": 33,
+    "C": 34,
+    "D": 35
+  },
+  "counts": {
+    "test": 80
+  },
+  "failures_logged": 0,
+  "setup_seconds": 16.009,
+  "scoring_seconds": 89.682,
+  "files": {
+    "test_outputs.csv": {
+      "sha256": "68dc01d015720875ce93602b17af4a107d9cee876411421ee8b6c68bf479ce55",
+      "bytes": 20125
+    },
+    "inference_trace.csv": {
+      "sha256": "b5dcb87e2de6fb4e34b21f0496a776baacbd5896b878d4af2c537df5b4ab7bdc",
+      "bytes": 2486
+    },
+    "teacher_failures.csv": {
+      "sha256": "6fcacc97e73537599b9bc74fa92671ffd5694929981b06d324d8a1d41c5d8e85",
+      "bytes": 43
+    }
+  }
+}
