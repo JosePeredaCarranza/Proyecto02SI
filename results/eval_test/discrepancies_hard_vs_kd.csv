@@ -1,0 +1,13 @@
+id,texto,etiqueta_humana,pred_e0_tfidf,pred_e1_qwen,pred_e2_hard,conf_e2_hard,pred_e3_kd,conf_e3_kd,discrepan_hard_kd,probs_e2_hard,probs_e3_kd
+ZEN-341,Mensaje al querer abrir outlook,C,C,C,C,0.4374,D,0.4531,1,"[0.1537, 0.0838, 0.4374, 0.3251]","[0.1034, 0.0441, 0.3993, 0.4531]"
+ZEN-796,Los usuarios no reciben los correos de [NAME],C,D,C,A,0.3599,C,0.3942,1,"[0.3599, 0.119, 0.3484, 0.1727]","[0.2978, 0.0898, 0.3942, 0.2182]"
+ZEN-874,Aprobación para acceder al buzón de [NAME],C,C,C,A,0.3267,D,0.438,1,"[0.3267, 0.1375, 0.2141, 0.3217]","[0.2686, 0.0794, 0.214, 0.438]"
+ZEN-986,Incorporación de personas,A,D,A,A,0.3713,D,0.4516,1,"[0.3713, 0.0688, 0.1995, 0.3604]","[0.3016, 0.044, 0.2028, 0.4516]"
+ZEN-1336,No es posible iniciar sesión en Skype,C,D,C,C,0.5613,D,0.5065,1,"[0.0686, 0.0575, 0.5613, 0.3126]","[0.0448, 0.0326, 0.4161, 0.5065]"
+ZEN-1347,Skype no inicia sesión,C,C,C,C,0.5264,D,0.5331,1,"[0.074, 0.0419, 0.5264, 0.3577]","[0.047, 0.0253, 0.3946, 0.5331]"
+ZEN-1348,No puedo iniciar sesión en Skype,C,D,C,C,0.5792,D,0.492,1,"[0.0684, 0.0587, 0.5792, 0.2937]","[0.0442, 0.0338, 0.4299, 0.492]"
+ZEN-1708,No pude abrir archivos del disco corporativo G (directorio UA),B,D,B,A,0.3174,D,0.3278,1,"[0.3174, 0.2231, 0.214, 0.2455]","[0.2771, 0.173, 0.222, 0.3278]"
+ZEN-2802,Mal funcionamiento del portátil al eliminar archivos,B,D,D,A,0.4605,D,0.3959,1,"[0.4605, 0.0619, 0.2226, 0.2549]","[0.3412, 0.0389, 0.224, 0.3959]"
+ZEN-3007,Falta conexión con actualizaciones en el sistema [SERVER],D,D,A,C,0.2789,D,0.3181,1,"[0.2486, 0.2476, 0.2789, 0.2249]","[0.199, 0.1759, 0.3071, 0.3181]"
+ZEN-3958,Falta conexión con McAfee en el sistema [SERVER],D,D,D,B,0.3583,C,0.3199,1,"[0.1535, 0.3583, 0.2854, 0.2028]","[0.1183, 0.2617, 0.3199, 0.3001]"
+ZEN-10249,SIN ACCESO A [LOCATION] GRUPO J,B,B,B,A,0.2997,D,0.3349,1,"[0.2997, 0.1725, 0.2326, 0.2952]","[0.2827, 0.1441, 0.2383, 0.3349]"

@@ -1,0 +1,5 @@
+experimento,modelo,split,accuracy,f1_macro,p50_ms,p95_ms,throughput_tps,tamano_pesos_mb,ram_modelo_mb,origen_benchmark
+E1,Profesor Qwen 3B,test,0.7375,0.739035,1059.02,1624.117,0.89,2325.76,,traza local de prueba
+E0,TF-IDF + LR,test,0.6125,0.607064,0.366,0.743,2262.72,0.06,0.12,local_live
+E2,Estudiante A - duro,test,0.575,0.563815,21.784,41.305,41.7,516.25,516.23,local_live
+E3,Estudiante B - KD,test,0.5375,0.516621,21.109,36.589,43.48,516.25,516.23,local_live

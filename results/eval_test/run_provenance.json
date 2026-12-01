@@ -1,0 +1,49 @@
+{
+  "repository_commit": "8ecd7b2c576a623ee946f01a29494b3c228ec580",
+  "reference": {
+    "id": "zenodo-7648117-original-v1",
+    "doi": "10.5281/zenodo.7648117",
+    "test_csv_sha256": "f98fc99b573312b74772f1119a8d00c980d171c94567a75b17388ae18a2094e2",
+    "num_tickets": 80
+  },
+  "teacher_run": {
+    "config_sha256": "998e005160b3b91e90521eb7eeb10f32b678b2fe901d11cd2be7ff9e641f514d",
+    "gguf_sha256": "2c63dde5f2c9ab1fd64d47dee2d34dade6ba9ff62442d1d20b5342310c982081",
+    "gguf_revision": "7dabda4d13d513e3e842b20f0d435c732f172cbe",
+    "prompt_version": "ticket_service_es_v1",
+    "predictions_sha256": "68dc01d015720875ce93602b17af4a107d9cee876411421ee8b6c68bf479ce55",
+    "trace_sha256": "b5dcb87e2de6fb4e34b21f0496a776baacbd5896b878d4af2c537df5b4ab7bdc"
+  },
+  "student_sha256": {
+    "hard": "34ec816fef2a0c8e6a5689461a0c862ea53beb1e5f7ec9002a2f68fafc7808b8",
+    "kd": "f292a8984a67a93840f27c55c9300ae6981e3d71119cec1518e9e8485ed0f920"
+  },
+  "outputs_sha256": {
+    "metrics.csv": "11f2e74d5dc9fed41c28ca0cc1e0cbb6f67e4f61840ce6865ecdb7be7ab229ba",
+    "predictions_by_ticket.csv": "52c5892d9b58af5617393d95055c6164cb083d4cb635a82862e80a82d358ad1f",
+    "eval_summary.json": "a5689d8820a6bda09ae7f62b109013d2df588cb507ed2be257d2189f15f27c26"
+  },
+  "reference_label_agreement": "four models evaluated on exactly 80 matched IDs",
+  "paired_accuracy_comparison": {
+    "kd_minus_hard_accuracy": -0.0375,
+    "paired_bootstrap_repetitions": 10000,
+    "bootstrap_seed": 42,
+    "paired_bootstrap_95_ci": [
+      -0.1,
+      0.025
+    ],
+    "hard_only_correct": [
+      "ZEN-341",
+      "ZEN-986",
+      "ZEN-1336",
+      "ZEN-1347",
+      "ZEN-1348"
+    ],
+    "kd_only_correct": [
+      "ZEN-796",
+      "ZEN-3007"
+    ],
+    "different_predictions": 12,
+    "paired_exact_mcnemar_p": 0.453125
+  }
+}
