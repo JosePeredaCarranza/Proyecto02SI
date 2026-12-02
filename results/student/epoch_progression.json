@@ -1,0 +1,173 @@
+{
+  "split": "val",
+  "purpose": "DIAGNOSTIC_EPOCH_PROGRESSION_ONLY",
+  "val_used_for_selection": false,
+  "test_used": false,
+  "seed": 42,
+  "teacher_val": {
+    "accuracy": 0.75,
+    "f1_macro": 0.7505252100840336,
+    "correct": 30,
+    "count": 40
+  },
+  "models": {
+    "hard": {
+      "mode": "hard",
+      "initial_state_sha256": "96e96076a21e818d8aa0ef38261b3be23d7ba9c21ce66613a63243d299641006",
+      "final_state_sha256": "64939c49422ff11d3fd5bb9fcf67ce4b7b204170d332341360cffeeffae96022",
+      "epochs": [
+        {
+          "epoch": 0,
+          "train_loss": null,
+          "val": {
+            "accuracy": 0.25,
+            "f1_macro": 0.1,
+            "f1_per_class": {
+              "A": 0.0,
+              "B": 0.0,
+              "C": 0.0,
+              "D": 0.4
+            },
+            "count": 40,
+            "absent_class_policy": "F1=0; macro sobre A/B/C/D",
+            "correct": 10
+          }
+        },
+        {
+          "epoch": 1,
+          "train_loss": 1.367437105178833,
+          "val": {
+            "accuracy": 0.25,
+            "f1_macro": 0.1,
+            "f1_per_class": {
+              "A": 0.0,
+              "B": 0.0,
+              "C": 0.0,
+              "D": 0.4
+            },
+            "count": 40,
+            "absent_class_policy": "F1=0; macro sobre A/B/C/D",
+            "correct": 10
+          }
+        },
+        {
+          "epoch": 2,
+          "train_loss": 1.1931556129455567,
+          "val": {
+            "accuracy": 0.45,
+            "f1_macro": 0.41740576496674053,
+            "f1_per_class": {
+              "A": 0.42857142857142855,
+              "B": 0.5714285714285714,
+              "C": 0.18181818181818182,
+              "D": 0.4878048780487805
+            },
+            "count": 40,
+            "absent_class_policy": "F1=0; macro sobre A/B/C/D",
+            "correct": 18
+          }
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.8085821652412415,
+          "val": {
+            "accuracy": 0.725,
+            "f1_macro": 0.7231811145510836,
+            "f1_per_class": {
+              "A": 0.7,
+              "B": 0.7368421052631579,
+              "C": 0.7058823529411765,
+              "D": 0.75
+            },
+            "count": 40,
+            "absent_class_policy": "F1=0; macro sobre A/B/C/D",
+            "correct": 29
+          }
+        }
+      ]
+    },
+    "kd": {
+      "mode": "kd",
+      "initial_state_sha256": "96e96076a21e818d8aa0ef38261b3be23d7ba9c21ce66613a63243d299641006",
+      "final_state_sha256": "52b0952720508fa688d5cd1426b042d0aac7150f04a861abd78472e295636d54",
+      "epochs": [
+        {
+          "epoch": 0,
+          "train_loss": null,
+          "val": {
+            "accuracy": 0.25,
+            "f1_macro": 0.1,
+            "f1_per_class": {
+              "A": 0.0,
+              "B": 0.0,
+              "C": 0.0,
+              "D": 0.4
+            },
+            "count": 40,
+            "absent_class_policy": "F1=0; macro sobre A/B/C/D",
+            "correct": 10
+          }
+        },
+        {
+          "epoch": 1,
+          "train_loss": 2.836857309341431,
+          "val": {
+            "accuracy": 0.25,
+            "f1_macro": 0.1,
+            "f1_per_class": {
+              "A": 0.0,
+              "B": 0.0,
+              "C": 0.0,
+              "D": 0.4
+            },
+            "count": 40,
+            "absent_class_policy": "F1=0; macro sobre A/B/C/D",
+            "correct": 10
+          }
+        },
+        {
+          "epoch": 2,
+          "train_loss": 2.5441433715820314,
+          "val": {
+            "accuracy": 0.4,
+            "f1_macro": 0.3398268398268398,
+            "f1_per_class": {
+              "A": 0.3333333333333333,
+              "B": 0.5714285714285714,
+              "C": 0.0,
+              "D": 0.45454545454545453
+            },
+            "count": 40,
+            "absent_class_policy": "F1=0; macro sobre A/B/C/D",
+            "correct": 16
+          }
+        },
+        {
+          "epoch": 3,
+          "train_loss": 1.8813087463378906,
+          "val": {
+            "accuracy": 0.7,
+            "f1_macro": 0.6959325396825397,
+            "f1_per_class": {
+              "A": 0.7777777777777778,
+              "B": 0.6666666666666666,
+              "C": 0.625,
+              "D": 0.7142857142857143
+            },
+            "count": 40,
+            "absent_class_policy": "F1=0; macro sobre A/B/C/D",
+            "correct": 28
+          }
+        }
+      ]
+    }
+  },
+  "official_epoch3_check": {
+    "hard_acc_match": true,
+    "kd_acc_match": true,
+    "official_hard_acc": 0.725,
+    "reproduced_hard_acc": 0.725,
+    "official_kd_acc": 0.7,
+    "reproduced_kd_acc": 0.7
+  }
+}
