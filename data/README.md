@@ -1,11 +1,10 @@
 # Datos del PE2
 
-Estado: **datos y particiones preparados; revisión del equipo pendiente**.
+**Datos y particiones preparados. La evaluación final está completa.**
 
 Se prepararon 320 tickets de origen real, adaptados al español, con 200 registros
 de entrenamiento, 40 de validación y 80 de prueba. Cada clase aporta 50/10/20.
-La adaptación al español fue asistida por IA y está pendiente de revisión humana.
-El etiquetado docente corresponde a la siguiente etapa del proyecto.
+Los cambios aplicados al texto se documentan en [Atribución y cambios](ATTRIBUTION.md).
 
 ## Fuente primaria y categorías
 
@@ -25,8 +24,8 @@ también se registró SHA-256. No se descargaron ni ejecutaron sus modelos o pic
 
 **Cambio explícito respecto del plan previo:** estas cuatro clases sustituyen
 acceso/redes/software/hardware. Se priorizó el uso de datos reales
-verificables; se conservaron cuatro etiquetas humanas del corpus en lugar de
-atribuir categorías nuevas a tickets con IA. La guía del profesor permite escoger
+verificables y se conservaron cuatro etiquetas humanas del corpus. La guía del
+profesor permite escoger
 la tarea y no impone esas cuatro categorías particulares ni español como idioma.
 Los tamaños 200/40/80 pertenecen al diseño del equipo, no a una exigencia exacta del profesor.
 

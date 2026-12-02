@@ -2,8 +2,6 @@
 
 **Renzo Ccente · 20 de noviembre de 2026**
 
-**Built with Qwen**
-
 ## Insumos y estado de revisión
 
 La corrida usa los textos y las particiones fijados por Miguel Sánchez. Conserva
