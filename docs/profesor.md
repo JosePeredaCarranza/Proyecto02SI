@@ -26,6 +26,4 @@ Para generar de nuevo los logits, instala `requirements-teacher.txt` en un entor
 python -m src.teacher score --model tmp/qwen2.5-3b-instruct-q5_k_m.gguf --output tmp/teacher-replica
 ```
 
-El 20/11/2026 se usó Codex (GPT-6) para implementar este bloque y preparar pruebas y borradores de documentación. La corrida local, los IDs y los hashes respaldan la verificación.
-
 [Qwen 3B GGUF](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF) · [llama-cpp-python 0.3.19](https://github.com/abetlen/llama-cpp-python/tree/v0.3.19)

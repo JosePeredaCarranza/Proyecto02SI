@@ -33,8 +33,8 @@
   "duplicate_groups": 288,
   "largest_duplicate_group": 13,
   "near_duplicate_edges": 122,
-  "human_labels": "original human source labels transferred to Spanish; team confirmation pending",
-  "teacher_outputs": "not generated; pending teacher-labeling stage",
+  "human_labels": "original manual source labels transferred to Spanish and retained in the recorded adjudication; independent double review incomplete",
+  "teacher_outputs": "published in results/teacher/teacher_outputs.csv; keyed by ticket ID and text hash",
   "files": {
     "train.csv": {
       "sha256": "d6eee7a977bb1168590beef4e85d1f61f71e60978ef3d04c7a1ae897f7199e8b",

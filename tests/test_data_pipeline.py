@@ -69,7 +69,7 @@ class DatasetTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Invalid human reference"):
                 validate(data)
 
-    def test_empty_review_cannot_freeze_or_modify_labels(self):
+    def test_incomplete_review_cannot_freeze_or_modify_labels(self):
         with tempfile.TemporaryDirectory(prefix="pe2_review_pending_") as folder:
             root = Path(folder)
             data = root / "data"
@@ -99,7 +99,10 @@ class DatasetTests(unittest.TestCase):
             write_csv(path, rows, list(rows[0]))
             with patch("apply_team_review.ROOT", root), contextlib.redirect_stdout(io.StringIO()):
                 apply_team_review.main()
-            self.assertTrue(validate(data, require_team_review=True)["team_review_complete"])
+            report = validate(data, require_team_review=True)
+            self.assertTrue(report["team_review_complete"])
+            self.assertEqual(report["adjudication"]["test"]["match_evaluation_reference"], 80)
+            self.assertEqual(report["adjudication"]["val"]["match_evaluation_reference"], 40)
 
 
 class SourceJoinTests(unittest.TestCase):

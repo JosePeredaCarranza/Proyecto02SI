@@ -4,7 +4,7 @@ Comparamos dos DistilBERT entrenados con etiquetas de Qwen. Uno aprende la clase
 
 ## Estado actual
 
-El conjunto de datos reúne 320 tickets en español. Hay 200 para entrenamiento, 40 para validación y 80 para prueba. [Notebook ejecutado](notebooks/solPE2_miguel-sanchez_renzo-ccente_jose-pereda_arnol-condori.ipynb) · [Métricas de prueba](results/eval_test/metrics.csv) · [Benchmark](results/benchmark_test/main_table.csv)
+El conjunto reúne 320 tickets adaptados al español: 200 para entrenamiento, 40 para validación y 80 para prueba. El informe comprueba las etiquetas del profesor y reconstruye las métricas de prueba desde las predicciones archivadas. La adjudicación conserva las etiquetas manuales de origen usadas en esa corrida. [Notebook ejecutado](notebooks/solPE2_miguel-sanchez_renzo-ccente_jose-pereda_arnol-condori.ipynb) · [Métricas de prueba](results/eval_test/metrics.csv) · [Benchmark](results/benchmark_test/main_table.csv) · [Referencia de evaluación](data/review/README.md)
 
 ## Ejecutar la demo en Windows
 

@@ -7,6 +7,7 @@ import hashlib
 import json
 import re
 from collections import Counter, defaultdict
+from datetime import date
 from pathlib import Path
 
 from build_dataset import FIELDS, SIZES, duplicate_reason
@@ -95,26 +96,54 @@ def validate(data: Path, require_team_review: bool = False) -> dict:
                 require(left["split"] == right["split"], f"Near-duplicate leakage: {left['id']} / {right['id']}")
                 require(left["grupo_duplicados"] == right["grupo_duplicados"], "Unrecorded duplicate family")
     annotation_ids = {row["id"] for row in rows if row["split"] != "train"}
+    by_id = {row["id"]: row for row in rows}
     completed_reviews = []
+    first_review = {}
     for reviewer in (1, 2):
         annotations = load_csv(data / f"review/reviewer_{reviewer}.csv")
         require(len(annotations) == 120 and {row["id"] for row in annotations} == annotation_ids, "Review template ID mismatch")
-        by_id = {row["id"]: row for row in rows}
         require(all(row["texto"] == by_id[row["id"]]["texto"] and row["split"] == by_id[row["id"]]["split"] for row in annotations), "Review refers to different texts or splits")
         completed_reviews.append(sum(row["etiqueta"] in categories and bool(row["revisor"].strip()) and bool(row["fecha"].strip()) for row in annotations))
+        if reviewer == 1:
+            first_review = {row["id"]: row["etiqueta"] for row in annotations}
+
+    decisions = load_csv(data / "review/adjudication.csv")
+    require(len(decisions) == len(annotation_ids) and {row["id"] for row in decisions} == annotation_ids, "Adjudication ID mismatch")
+    adjudication = {split: dict.fromkeys(("decisions", "match_evaluation_reference", "first_review_agrees",
+                                         "first_review_disagrees", "first_review_blank"), 0)
+                    for split in ("val", "test")}
+    for row in decisions:
+        label = row["etiqueta_final"]
+        if not label:
+            continue
+        ticket_id = row["id"]
+        require(label in categories and row["responsable"].strip() and row["motivo"].strip(), f"Incomplete final decision: {ticket_id}")
+        require(bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", row["fecha"])), f"Invalid decision date: {ticket_id}")
+        date.fromisoformat(row["fecha"])
+        ticket = by_id[ticket_id]
+        counts_for_split = adjudication[ticket["split"]]
+        counts_for_split["decisions"] += 1
+        counts_for_split["match_evaluation_reference"] += label == ticket["etiqueta_humana"]
+        first_label = first_review[ticket_id]
+        if not first_label:
+            counts_for_split["first_review_blank"] += 1
+        elif first_label == label:
+            counts_for_split["first_review_agrees"] += 1
+        else:
+            counts_for_split["first_review_disagrees"] += 1
+
     if require_team_review:
         require(manifest["team_review_complete"], "Team review pending: complete the two independent annotation files and adjudication; do not invent reviewers")
         require(completed_reviews == [120, 120], "Incomplete independent team reviews")
         require(manifest["status"] == "frozen_after_team_review", "Final freeze missing")
-        decisions = load_csv(data / "review/adjudication.csv")
-        require(len(decisions) == 120 and {r["id"] for r in decisions} == annotation_ids, "Adjudication ID mismatch")
-        require(all(r["etiqueta_final"] in categories and r["responsable"].strip() and r["fecha"].strip() and r["motivo"].strip() for r in decisions), "Incomplete final decisions")
+        require(sum(item["match_evaluation_reference"] for item in adjudication.values()) == len(annotation_ids), "Final decisions must match the applied evaluation labels")
     report = {
         "automatic_checks": "PASS", "source_files_checked_against_publisher": source_verified,
         "counts": counts, "source_ids_unique": 320, "normalized_spanish_texts_unique": 320,
         "duplicate_ids": 0, "normalized_text_duplicates": 0, "cross_split_duplicate_families": 0,
         "near_duplicate_pairs_checked": pairs, "gold_labels_by_split": {k: dict(sorted(v.items())) for k, v in gold_counts.items()},
-        "known_email_or_ipv4_patterns": 0, "teacher_outputs_generated": 0,
+        "known_email_or_ipv4_patterns": 0,
+        "adjudication": adjudication,
         "team_reviews_completed": completed_reviews, "team_review_complete": manifest["team_review_complete"],
         "status": manifest["status"],
         "limits": "Heuristic leakage and PII checks are not proof of semantic uniqueness, complete anonymization or translation accuracy.",

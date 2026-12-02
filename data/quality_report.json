@@ -51,10 +51,25 @@
     }
   },
   "known_email_or_ipv4_patterns": 0,
-  "teacher_outputs_generated": 0,
+  "adjudication": {
+    "val": {
+      "decisions": 40,
+      "match_evaluation_reference": 40,
+      "first_review_agrees": 35,
+      "first_review_disagrees": 2,
+      "first_review_blank": 3
+    },
+    "test": {
+      "decisions": 80,
+      "match_evaluation_reference": 80,
+      "first_review_agrees": 66,
+      "first_review_disagrees": 4,
+      "first_review_blank": 10
+    }
+  },
   "team_reviews_completed": [
     107,
-    0
+    120
   ],
   "team_review_complete": false,
   "status": "prepared_for_team_review",

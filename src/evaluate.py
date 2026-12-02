@@ -47,10 +47,12 @@ def load_categories(data_dir: Path) -> dict:
     return read_json(data_dir / "categories.json")
 
 
-def reference_status(data_dir: Path) -> str:
+def reference_status(data_dir: Path, split: str = "val") -> str:
     manifest = read_json(data_dir / "dataset_manifest.json")
     if manifest.get("team_review_complete") and manifest.get("status") == "frozen_after_team_review":
         return "team_adjudicated"
+    if split == "test" and manifest.get("source_doi") == "10.5281/zenodo.7648117":
+        return "zenodo_original_manual_labels"
     return "provisional_source_labels"
 
 
@@ -248,7 +250,7 @@ def main() -> None:
     hard_dir = resolve_checkpoint(args.hard, "student_hard")
     kd_dir = resolve_checkpoint(args.kd, "student_kd")
 
-    ref_status = reference_status(args.data_dir)
+    ref_status = reference_status(args.data_dir, args.split)
     categories = load_categories(args.data_dir)
     eval_csv = args.data_dir / f"{args.split}.csv"
     eval_tickets = load_tickets(eval_csv, args.split)
