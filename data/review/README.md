@@ -1,13 +1,7 @@
 # Hojas de revisión
 
-[reviewer_1.csv](reviewer_1.csv) y [reviewer_2.csv](reviewer_2.csv) registran anotaciones por separado. [adjudication.csv](adjudication.csv) guarda la decisión final de cada uno de los 120 tickets de validación y prueba.
+[reviewer_1.csv](reviewer_1.csv) contiene la primera anotación. En [reviewer_2.csv](reviewer_2.csv), `revisor` identifica a quien registra la categoría de referencia consignada en [provenance.csv](../provenance.csv).
 
-- Cada revisor usa la [guía](../labeling_guide.md), reserva la etiqueta cuando falta contexto y firma únicamente los casos que revisó. Para contrastar una traducción, consulta el original por `source_id`.
-- La decisión final registra etiqueta, responsable, fecha y motivo. Consulta la [categoría histórica](../provenance.csv) al resolver los desacuerdos.
+[adjudication.csv](adjudication.csv) documenta el cierre de los 120 tickets con la referencia de la evaluación publicada. Hubo 101 coincidencias con la primera anotación, 6 desacuerdos y 13 casos sin clase en esa hoja. La decisión de cada caso coincide con la clase almacenada en [val.csv](../val.csv) o [test.csv](../test.csv).
 
-Para aplicar un conjunto completo de decisiones, ejecuta estos comandos desde la raíz. El primero actualiza las etiquetas y el manifiesto para esa versión.
-
-```powershell
-python -X utf8 scripts/apply_team_review.py
-python -X utf8 scripts/validate_dataset.py --require-team-review
-```
+El entrenamiento toma los textos de [train.csv](../train.csv) y los objetivos de [Qwen](../../results/teacher/teacher_outputs.csv). La validación y la prueba leen `etiqueta_humana` de sus particiones. Los resultados guardados corresponden a esa referencia.
