@@ -107,8 +107,9 @@ de la empresa. No se evaluarán modelos antes de resolver y cerrar esta revisió
 
 - Se conserva íntegro el original en los CSV descargados y se enlaza por ID/hash.
 - Se retiran avisos de reenvío del sistema y se normalizan espacios para deduplicar.
-- Los textos se adaptan al español con IA y se ocultan identificadores residuales.
-  Se mantienen productos, acrónimos y marcadores; no se añaden causas ni soluciones.
+- Se adaptan los textos al español y se ocultan identificadores residuales. Se
+  mantienen productos, acrónimos y marcadores sin añadir causas ni soluciones.
+  El procedimiento se documenta en [Atribución y cambios](ATTRIBUTION.md).
 - La traducción puede colapsar expresiones distintas; los textos normalizados
   repetidos se descartan y se sustituyen por otros IDs reales.
 - Las familias detectadas de textos similares se asignan completas a un solo

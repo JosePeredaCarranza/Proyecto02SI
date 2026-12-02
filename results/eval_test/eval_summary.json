@@ -3,9 +3,9 @@
   "reference_status": "zenodo_original_manual_labels",
   "eval_csv_sha256": "f98fc99b573312b74772f1119a8d00c980d171c94567a75b17388ae18a2094e2",
   "checkpoints": {
-    "hard": "C:\\Users\\USER\\OneDrive\\Documentos\\ChatGPT\\ProyectoSI\\models\\student_provisional\\student_hard",
-    "kd": "C:\\Users\\USER\\OneDrive\\Documentos\\ChatGPT\\ProyectoSI\\models\\student_provisional\\student_kd",
-    "baseline_tfidf": "C:\\Users\\USER\\OneDrive\\Documentos\\ChatGPT\\ProyectoSI\\tmp\\pe2-final-8ecd7b2\\models\\tfidf_baseline.joblib"
+    "hard": "models/student_provisional/student_hard",
+    "kd": "models/student_provisional/student_kd",
+    "baseline_tfidf": "models/tfidf_baseline.joblib"
   },
   "categories": {
     "A": {

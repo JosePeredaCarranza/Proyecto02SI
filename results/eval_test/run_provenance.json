@@ -21,7 +21,7 @@
   "outputs_sha256": {
     "metrics.csv": "11f2e74d5dc9fed41c28ca0cc1e0cbb6f67e4f61840ce6865ecdb7be7ab229ba",
     "predictions_by_ticket.csv": "52c5892d9b58af5617393d95055c6164cb083d4cb635a82862e80a82d358ad1f",
-    "eval_summary.json": "a5689d8820a6bda09ae7f62b109013d2df588cb507ed2be257d2189f15f27c26"
+    "eval_summary.json": "c6f8af85f727736fc00ab16541678ebf267d739324506bce98bc3579521e493a"
   },
   "reference_label_agreement": "four models evaluated on exactly 80 matched IDs",
   "paired_accuracy_comparison": {
