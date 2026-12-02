@@ -240,12 +240,5 @@ def main() -> None:
                 ]
             )
 
-    st.divider()
-    st.caption(
-        "⚠️ **Las probabilidades no garantizan certeza; el sistema es un prototipo académico.** "
-        "Los resultados dependen del dominio del dataset (4 servicios de TI) y de las etiquetas de entrenamiento."
-    )
-
-
 if __name__ == "__main__":
     main()
