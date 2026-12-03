@@ -1,121 +1,121 @@
 id,split,texto,etiqueta,revisor,fecha,observaciones
-ZEN-191,test,Complemento de banco,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-229,test,Crear carpeta dentro de J: Administración R&D,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-249,test,Power BI no proporciona mis informes,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-341,test,Mensaje al querer abrir outlook,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-585,test,"Por favor, crear buzón compartido.",C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-586,test,Acceso al buzón compartido,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-593,val,Trabajos posteriores a [TICKET ID] - Acceso a archivos,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-606,val,Crear buzón compartido,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-632,val,Solicitud de dirección de correo compartida,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-633,val,Nuevo registro de Okta,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-647,test,Acceso al correo del equipo en Outlook,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-653,test,Acceso a buzón compartido,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-678,val,Bloquear correo de [NAME],C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-727,val,Reconfigurar [LOCATION] en un teléfono nuevo,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-762,test,Solicitar acceso al correo de [NAME],C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-778,val,[NAME] efectos de Citrix y unidad J en LT,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-796,test,Los usuarios no reciben los correos de [NAME],C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-850,test,Instalación de software,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-874,test,Aprobación para acceder al buzón de [NAME],C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-875,test,Lista de correo sever,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-881,test,FALLO al desbloquear BitLocker,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-883,val,Rendimiento irregular de Skype,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-906,test,Configuración del sistema,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-923,test,Error con enlace de formación de cumplimiento,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-925,test,Configuración del software Top Ronda 3,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-926,val,No puedo acceder a los archivos,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-932,val,Solicitud de acceso a recurso compartido de archivos,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-949,val,Instalación y permiso para utilizar SID,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-951,test,No se reciben correos externos,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-954,test,"Por favor, darme permiso para eliminar archivos en la unidad J, INS-ZR, para poder agregar consultas en Access",B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-986,test,Incorporación de personas,A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-987,test,INSTALAR ACTUALIZACIÓN DE SICALC,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-990,test,instalacion de onedrive,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-1007,test,archivos pdf pasan a wordpad y no se pueden leer,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-1017,test,Abrir carpeta de archivos de Google Drive,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-1025,test,Desactivar dirección de correo: [EMAIL],A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-1026,val,El calendario de Outlook no se puede ver,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-1030,val,Permiso para unidad R,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-1045,val,Faltan credenciales de Citrix,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-1058,test,Habilitación de carpeta,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-1069,test,Instalación de software para registro horario electrónico,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-1071,test,Acceso a unidad R para integrante del equipo,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-1073,test,Actualización de SICALC,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-1077,val,NO FUNCIONA CORREO ELECTRONICO,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-1080,val,Problemas con Outlook,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-1094,test,Habilitar mi acceso,A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-1100,test,Instalar programa BarTender,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-1161,val,Fallos muy frecuentes del navegador Google Chrome,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-1192,val,Instalación de Contaction,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-1201,test,Aviso de bloqueo de BitLocker - [NAME],D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-1231,val,Inicio de sesión de Marker DB Citrix DotNet,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-1234,test,Reinstalación de R y RStudio,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-1247,val,Faltan correos en Outlook,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-1254,val,Error de conexión a unidad J a través de Citrix,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-1263,test,Acceso a carpeta de Marketing,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-1265,test,Cancelación de usuario y accesos de [NAME],A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-1266,val,Instalación de Visio,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-1274,test,Necesito tener instalado Extech RHT10 Software,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-1312,test,RE: Aplicación Field Book,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-1314,test,Nuevo usuario - [NAME],A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-1336,test,No es posible iniciar sesión en Skype,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-1347,test,Skype no inicia sesión,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-1348,test,No puedo iniciar sesión en Skype,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-1356,test,Skype sin acceso,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-1399,test,Registrar usuario y comprar equipo - [LOCATION][TICKET ID] - [NAME],A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-1402,test,Acceso a unidad virtual J:,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-1407,val,Cierre de una cuenta de correo electrónico,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-1408,test,Crear grupo de AD para [COMPANY] Scandinavia para myHR,A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-1413,val,Eliminar portátil de AD,A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-1417,val,Falta [LOCATION] GPO para [LOCATION]/[ADDRESS],A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-1418,test,Falta un grupo en AD,A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-1420,test,"Por favor, crear nueva OU West",A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-1423,test,[TICKET ID] Matrimonio y solicitud de cambio de nombre para: [NAME] ([COMPANY]; [NAME]),A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-1430,val,[TICKET ID] Configurar cuenta de Windows y servicios adicionales para [NAME] ([COMPANY]; [LOCATION]) (ID de solicitud [TICKET ID]),A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-1431,test,Unidades de red y permisos,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-1436,test,Crear nuevas OU North_America y South_America,A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-1440,test,Pertenencia a grupo de correo,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-1445,val,Urgente: crear cuenta de AD para [NAME],A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-1591,val,Acceso a carpeta pública,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-1607,test,Eliminar usuario [USERNAME],A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-1640,test,Migración de servidor de archivos [LOCATION] (de [SERVER] a [SERVER]),B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-1647,test,Se necesita información de la cuenta,A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-1708,test,No pude abrir archivos del disco corporativo G (directorio UA),B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-2181,test,No puedo conectar con la carpeta GROUPS,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-2549,val,Añadir usuario [COMPANY]up/[USERNAME] para soporte de Leasy,A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-2802,test,Mal funcionamiento del portátil al eliminar archivos,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-2931,test,[SERVER] unidad R:/,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-3007,test,Falta conexión con actualizaciones en el sistema [SERVER],D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-3576,val,Cambio del buzón de mensajes de alertas de Nexthink,A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-3638,val,Delegación de grupo - [SERVER]-LIMS,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-3958,test,Falta conexión con McAfee en el sistema [SERVER],D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-4140,test,"Cancelación de usuario y accesos de [NAME]. Por favor, cancelar el usuario de [NAME]. ¡Gracias!",A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-4392,test,NO CONSIGO ACCESO [LOCATION] COMPROBANTES DE PAGOS,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-4434,test,Instalación de Power BI PRO,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-4622,test,SharePoint no accesible,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-5226,test,J:ZR-Muster: restaurar carpetas/archivos,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-5254,test,Distribuidor de correo [SERVER]-SFO y [SERVER] M. [NAME],A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-5332,test,Actualización del paquete Office,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-5626,test,Añadir usuario a grupo de AD,A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-5984,val,"Cancelación de usuario y accesos de [NAME]. Por favor, cancelar el usuario de [NAME] y crear el alias de correo para [NAME] (se adjunta autorización). ¡Gracias!",A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-6042,val,Instalacion de carpeta J en Red,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-6258,test,Acceso a [COMPANY] interno,A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-6341,val,Creación de un nuevo grupo de distribución en [LOCATION],A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-6576,val,"Configurar acceso para usar el grupo kes all users. Por favor, configurar para el buzón [EMAIL] el derecho a usar el grupo de distribución de correo all users de [COMPANY]. Remitir el ticket a BEAS. La solicitud está aprobada. [NAME]",A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-7480,test,Acceso a unidades compartidas de Aardevo,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-7962,test,Acceso a igarage denegado,A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-8957,test,Power BI no consigue publicar,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-9128,test,Necesitamos que [NAME] se conecte a la unidad R,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-9474,test,Instalación de Power BI,C,Jose,2026-12-01,Se mantiene la categoría de Microsoft 365.
-ZEN-9554,val,Se necesitan privilegios de RDP,A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-10095,val,Citrix Receiver tarda mucho en abrirse,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-10249,test,SIN ACCESO A [LOCATION] GRUPO J,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-10474,test,Cambio de un carácter en el nombre principal de usuario,A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-10791,test,Puesta en marcha de Crop Manager - sin acceso interno,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-11092,val,"Fallo al conectar con las unidades J:, U: y X:",B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-11403,val,La sincronización de SharePoint no funciona,D,Jose,2026-12-01,Se mantiene la categoría de software general.
-ZEN-11462,test,Habilitar accesos a carpeta de Tesorería,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-11562,val,Solicito copia de respaldo del archivo,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
-ZEN-14017,test,"Crear nuevo DG en [LOCATION] OU. Por favor, crear un nuevo grupo de distribución en el que pueda añadir y eliminar usuarios en AD. Debe llamarse [SERVER] y la dirección de correo debe ser la misma.",A,Jose,2026-12-01,Se mantiene la categoría de identidad y cuentas de dominio.
-ZEN-14256,test,Sin acceso al grupo J,B,Jose,2026-12-01,Se mantiene la categoría de archivos y carpetas compartidas.
+ZEN-191,test,Complemento de banco,D,Jose,2026-12-01,La mención de un complemento apunta a software. El ticket no identifica la aplicación.
+ZEN-229,test,Crear carpeta dentro de J: Administración R&D,B,Jose,2026-12-01,Solicita crear una carpeta en la unidad de red J: dentro del área de Administración R&D.
+ZEN-249,test,Power BI no proporciona mis informes,C,Jose,2026-12-01,El fallo afecta a los informes de Power BI. La etiqueta C supone que el soporte de Power BI se agrupa con los servicios de Microsoft 365.
+ZEN-341,test,Mensaje al querer abrir outlook,C,Jose,2026-12-01,"El mensaje aparece al abrir Outlook, que es la aplicación de correo afectada."
+ZEN-585,test,"Por favor, crear buzón compartido.",C,Jose,2026-12-01,Solicita crear un buzón compartido para usarlo como recurso de correo.
+ZEN-586,test,Acceso al buzón compartido,C,Jose,2026-12-01,Pide acceso a un buzón compartido. El permiso corresponde a correo.
+ZEN-593,val,Trabajos posteriores a [TICKET ID] - Acceso a archivos,B,Jose,2026-12-01,El seguimiento del ticket se refiere al acceso a archivos.
+ZEN-606,val,Crear buzón compartido,C,Jose,2026-12-01,El recurso nuevo que se solicita es un buzón compartido.
+ZEN-632,val,Solicitud de dirección de correo compartida,C,Jose,2026-12-01,Se pide una dirección de correo que pueda utilizarse de forma compartida.
+ZEN-633,val,Nuevo registro de Okta,D,Jose,2026-12-01,"Pide realizar un nuevo registro en Okta, que la guía incluye en software general."
+ZEN-647,test,Acceso al correo del equipo en Outlook,C,Jose,2026-12-01,Pide abrir el correo del equipo desde Outlook.
+ZEN-653,test,Acceso a buzón compartido,C,Jose,2026-12-01,Solicita habilitar el acceso a un buzón compartido.
+ZEN-678,val,Bloquear correo de [NAME],C,Jose,2026-12-01,El bloqueo solicitado se refiere al correo de la persona indicada.
+ZEN-727,val,Reconfigurar [LOCATION] en un teléfono nuevo,D,Jose,2026-12-01,Se pide reconfigurar un servicio en un teléfono nuevo. El texto no identifica cuál es el servicio.
+ZEN-762,test,Solicitar acceso al correo de [NAME],C,Jose,2026-12-01,"Solicita acceso al correo de otra persona, un permiso del servicio de correo."
+ZEN-778,val,[NAME] efectos de Citrix y unidad J en LT,D,Jose,2026-12-01,"Citrix da pie a clasificarlo como software general. Si el problema principal es la unidad J, correspondería a archivos compartidos."
+ZEN-796,test,Los usuarios no reciben los correos de [NAME],C,Jose,2026-12-01,El fallo afecta a la entrega de mensajes de un remitente concreto.
+ZEN-850,test,Instalación de software,D,Jose,2026-12-01,Se pide instalar software sin identificar una aplicación de alguna categoría específica.
+ZEN-874,test,Aprobación para acceder al buzón de [NAME],C,Jose,2026-12-01,La aprobación solicitada es para acceder a un buzón de correo.
+ZEN-875,test,Lista de correo sever,C,Jose,2026-12-01,El recurso que menciona el ticket es una lista de correo.
+ZEN-881,test,FALLO al desbloquear BitLocker,D,Jose,2026-12-01,"El fallo ocurre al desbloquear BitLocker, la herramienta de cifrado del equipo."
+ZEN-883,val,Rendimiento irregular de Skype,C,Jose,2026-12-01,"El rendimiento irregular afecta a Skype, incluido en la categoría de colaboración."
+ZEN-906,test,Configuración del sistema,D,Jose,2026-12-01,Pide configurar un sistema. El texto no identifica qué producto o servicio requiere el cambio.
+ZEN-923,test,Error con enlace de formación de cumplimiento,D,Jose,2026-12-01,Reporta un fallo al abrir un enlace de formación. El texto no identifica la plataforma.
+ZEN-925,test,Configuración del software Top Ronda 3,D,Jose,2026-12-01,La solicitud se refiere a configurar el software Top Ronda 3.
+ZEN-926,val,No puedo acceder a los archivos,B,Jose,2026-12-01,El problema principal es que el usuario no puede acceder a los archivos.
+ZEN-932,val,Solicitud de acceso a recurso compartido de archivos,B,Jose,2026-12-01,Solicita acceso a un recurso compartido de archivos.
+ZEN-949,val,Instalación y permiso para utilizar SID,D,Jose,2026-12-01,Pide instalar SID y obtener permiso para usar esa misma aplicación.
+ZEN-951,test,No se reciben correos externos,D,Jose,2026-12-01,El texto describe un problema de recepción de correo y encaja mejor en la categoría C.
+ZEN-954,test,"Por favor, darme permiso para eliminar archivos en la unidad J, INS-ZR, para poder agregar consultas en Access",B,Jose,2026-12-01,El permiso solicitado es para eliminar archivos de la unidad J. Las consultas de Access explican para qué necesita el permiso.
+ZEN-986,test,Incorporación de personas,A,Jose,2026-12-01,La incorporación de personas sugiere un alta de usuarios. El ticket no precisa qué cuentas o servicios hacen falta.
+ZEN-987,test,INSTALAR ACTUALIZACIÓN DE SICALC,D,Jose,2026-12-01,Solicita instalar una actualización de SICALC.
+ZEN-990,test,instalacion de onedrive,C,Jose,2026-12-01,"La instalación solicitada es de OneDrive, incluido en Microsoft 365 según la guía."
+ZEN-1007,test,archivos pdf pasan a wordpad y no se pueden leer,D,Jose,2026-12-01,Los PDF se abren con WordPad y no se pueden leer. El fallo afecta a la aplicación con la que se abren.
+ZEN-1017,test,Abrir carpeta de archivos de Google Drive,D,Jose,2026-12-01,"La carpeta está en Google Drive, una aplicación externa. También cabría B si ese servicio se atiende como almacenamiento compartido."
+ZEN-1025,test,Desactivar dirección de correo: [EMAIL],A,Jose,2026-12-01,Pide desactivar una dirección de correo. A sería coherente si la solicitud formara parte de una baja de usuario. El texto solo menciona el correo.
+ZEN-1026,val,El calendario de Outlook no se puede ver,C,Jose,2026-12-01,"El problema afecta al calendario de Outlook, un servicio de Microsoft 365."
+ZEN-1030,val,Permiso para unidad R,B,Jose,2026-12-01,Pide permisos sobre la unidad de red R.
+ZEN-1045,val,Faltan credenciales de Citrix,D,Jose,2026-12-01,"Las credenciales solicitadas son de Citrix, una aplicación que la guía incluye en software general."
+ZEN-1058,test,Habilitación de carpeta,B,Jose,2026-12-01,Pide habilitar una carpeta. La acción se dirige a un recurso de archivos.
+ZEN-1069,test,Instalación de software para registro horario electrónico,D,Jose,2026-12-01,Pide instalar una aplicación para el registro horario electrónico.
+ZEN-1071,test,Acceso a unidad R para integrante del equipo,B,Jose,2026-12-01,Solicita habilitar la unidad R para un integrante del equipo.
+ZEN-1073,test,Actualización de SICALC,D,Jose,2026-12-01,"La actualización afecta a SICALC, el programa nombrado en el ticket."
+ZEN-1077,val,NO FUNCIONA CORREO ELECTRONICO,C,Jose,2026-12-01,La incidencia afecta directamente al funcionamiento del correo electrónico.
+ZEN-1080,val,Problemas con Outlook,C,Jose,2026-12-01,Outlook es la aplicación que presenta el problema.
+ZEN-1094,test,Habilitar mi acceso,A,Jose,2026-12-01,"Solicita habilitar un acceso. Falta indicar si es a una cuenta, una carpeta o una aplicación."
+ZEN-1100,test,Instalar programa BarTender,D,Jose,2026-12-01,"Solicita instalar BarTender, una aplicación de impresión de etiquetas."
+ZEN-1161,val,Fallos muy frecuentes del navegador Google Chrome,D,Jose,2026-12-01,El fallo recurrente se produce en el navegador Google Chrome.
+ZEN-1192,val,Instalación de Contaction,D,Jose,2026-12-01,"Solicita instalar Contaction, el programa identificado en el ticket."
+ZEN-1201,test,Aviso de bloqueo de BitLocker - [NAME],D,Jose,2026-12-01,"El aviso corresponde al bloqueo de BitLocker, la herramienta de cifrado del equipo."
+ZEN-1231,val,Inicio de sesión de Marker DB Citrix DotNet,D,Jose,2026-12-01,El inicio de sesión corresponde a Marker DB mediante Citrix. Se menciona un entorno de aplicaciones concreto.
+ZEN-1234,test,Reinstalación de R y RStudio,D,Jose,2026-12-01,"Se pide reinstalar R y RStudio, herramientas de análisis y programación."
+ZEN-1247,val,Faltan correos en Outlook,C,Jose,2026-12-01,El usuario reporta mensajes que faltan en Outlook.
+ZEN-1254,val,Error de conexión a unidad J a través de Citrix,B,Jose,2026-12-01,El recurso al que no puede conectarse es la unidad J. Citrix es la vía de acceso.
+ZEN-1263,test,Acceso a carpeta de Marketing,B,Jose,2026-12-01,Se solicita acceso a la carpeta del área de Marketing.
+ZEN-1265,test,Cancelación de usuario y accesos de [NAME],A,Jose,2026-12-01,Pide dar de baja al usuario y cancelar sus accesos.
+ZEN-1266,val,Instalación de Visio,C,Jose,2026-12-01,"Se pide instalar Visio, que la guía incluye entre las aplicaciones de Office."
+ZEN-1274,test,Necesito tener instalado Extech RHT10 Software,D,Jose,2026-12-01,Se solicita instalar el programa Extech RHT10 para ese dispositivo.
+ZEN-1312,test,RE: Aplicación Field Book,D,Jose,2026-12-01,El asunto identifica a Field Book como la aplicación afectada. El texto no describe el problema concreto.
+ZEN-1314,test,Nuevo usuario - [NAME],A,Jose,2026-12-01,La solicitud consiste en dar de alta a un usuario nuevo.
+ZEN-1336,test,No es posible iniciar sesión en Skype,C,Jose,2026-12-01,"El problema de inicio de sesión ocurre en Skype, una aplicación de colaboración."
+ZEN-1347,test,Skype no inicia sesión,C,Jose,2026-12-01,Skype es el servicio que no consigue iniciar sesión.
+ZEN-1348,test,No puedo iniciar sesión en Skype,C,Jose,2026-12-01,El usuario indica que no puede iniciar sesión específicamente en Skype.
+ZEN-1356,test,Skype sin acceso,C,Jose,2026-12-01,"La pérdida de acceso corresponde a Skype, incluido en colaboración."
+ZEN-1399,test,Registrar usuario y comprar equipo - [LOCATION][TICKET ID] - [NAME],A,Jose,2026-12-01,El ticket incluye registrar a un usuario. La compra de equipo es un segundo pedido.
+ZEN-1402,test,Acceso a unidad virtual J:,B,Jose,2026-12-01,Solicita acceso a una unidad de red compartida.
+ZEN-1407,val,Cierre de una cuenta de correo electrónico,C,Jose,2026-12-01,El cierre solicitado se dirige a una cuenta de correo electrónico.
+ZEN-1408,test,Crear grupo de AD para [COMPANY] Scandinavia para myHR,A,Jose,2026-12-01,"Solicita crear un grupo en Active Directory, una tarea de administración de identidades."
+ZEN-1413,val,Eliminar portátil de AD,A,Jose,2026-12-01,Pide retirar el portátil de Active Directory y administrar así su pertenencia al dominio.
+ZEN-1417,val,Falta [LOCATION] GPO para [LOCATION]/[ADDRESS],A,Jose,2026-12-01,"La incidencia afecta a una directiva de grupo de Windows, identificada como GPO."
+ZEN-1418,test,Falta un grupo en AD,A,Jose,2026-12-01,El objeto que falta es un grupo en Active Directory.
+ZEN-1420,test,"Por favor, crear nueva OU West",A,Jose,2026-12-01,"Pide crear una unidad organizativa, un contenedor del directorio."
+ZEN-1423,test,[TICKET ID] Matrimonio y solicitud de cambio de nombre para: [NAME] ([COMPANY]; [NAME]),A,Jose,2026-12-01,El cambio de nombre de la persona requiere actualizar su identificación de usuario.
+ZEN-1430,val,[TICKET ID] Configurar cuenta de Windows y servicios adicionales para [NAME] ([COMPANY]; [LOCATION]) (ID de solicitud [TICKET ID]),A,Jose,2026-12-01,La solicitud principal es configurar una cuenta de Windows. También se mencionan servicios adicionales.
+ZEN-1431,test,Unidades de red y permisos,B,Jose,2026-12-01,El pedido trata sobre unidades de red y los permisos para acceder a ellas.
+ZEN-1436,test,Crear nuevas OU North_America y South_America,A,Jose,2026-12-01,Solicita crear dos unidades organizativas en el directorio.
+ZEN-1440,test,Pertenencia a grupo de correo,C,Jose,2026-12-01,La pertenencia solicitada es a un grupo de correo.
+ZEN-1445,val,Urgente: crear cuenta de AD para [NAME],A,Jose,2026-12-01,El ticket pide crear una cuenta de usuario en Active Directory.
+ZEN-1591,val,Acceso a carpeta pública,B,Jose,2026-12-01,"Pide acceso a una carpeta pública. Si fuera una carpeta de Outlook, correspondería a correo."
+ZEN-1607,test,Eliminar usuario [USERNAME],A,Jose,2026-12-01,La acción solicitada es eliminar una cuenta de usuario.
+ZEN-1640,test,Migración de servidor de archivos [LOCATION] (de [SERVER] a [SERVER]),B,Jose,2026-12-01,La migración afecta a un servidor de archivos y a sus recursos compartidos.
+ZEN-1647,test,Se necesita información de la cuenta,A,Jose,2026-12-01,Se solicita información de una cuenta. El ticket no aclara a qué sistema pertenece.
+ZEN-1708,test,No pude abrir archivos del disco corporativo G (directorio UA),B,Jose,2026-12-01,Los archivos que no se pueden abrir están en la unidad corporativa G.
+ZEN-2181,test,No puedo conectar con la carpeta GROUPS,B,Jose,2026-12-01,El usuario no logra conectarse a la carpeta GROUPS.
+ZEN-2549,val,Añadir usuario [COMPANY]up/[USERNAME] para soporte de Leasy,A,Jose,2026-12-01,La acción indicada es añadir un usuario para el soporte de Leasy. El texto no aclara si el alta es de dominio o de la aplicación.
+ZEN-2802,test,Mal funcionamiento del portátil al eliminar archivos,B,Jose,2026-12-01,"El fallo aparece al eliminar archivos. Para sostener B, esos archivos tendrían que estar en un recurso compartido."
+ZEN-2931,test,[SERVER] unidad R:/,B,Jose,2026-12-01,"Se identifica una unidad R asociada a un servidor, un recurso de red."
+ZEN-3007,test,Falta conexión con actualizaciones en el sistema [SERVER],D,Jose,2026-12-01,El problema se refiere a las actualizaciones de un sistema. No se identifica el componente que las gestiona.
+ZEN-3576,val,Cambio del buzón de mensajes de alertas de Nexthink,A,Jose,2026-12-01,"Se pide cambiar el buzón de alertas de Nexthink. Falta saber si afecta a la cuenta, al correo o a la configuración de Nexthink."
+ZEN-3638,val,Delegación de grupo - [SERVER]-LIMS,B,Jose,2026-12-01,Se solicita una delegación sobre un grupo LIMS. El texto no indica que el grupo controle archivos compartidos.
+ZEN-3958,test,Falta conexión con McAfee en el sistema [SERVER],D,Jose,2026-12-01,"La conexión que falla corresponde a McAfee, la aplicación de seguridad mencionada."
+ZEN-4140,test,"Cancelación de usuario y accesos de [NAME]. Por favor, cancelar el usuario de [NAME]. ¡Gracias!",A,Jose,2026-12-01,El pedido explícito es cancelar al usuario y sus accesos.
+ZEN-4392,test,NO CONSIGO ACCESO [LOCATION] COMPROBANTES DE PAGOS,B,Jose,2026-12-01,Solicita acceso a comprobantes de pagos. Falta saber si están en una carpeta compartida o en otra aplicación.
+ZEN-4434,test,Instalación de Power BI PRO,C,Jose,2026-12-01,Solicita instalar Power BI Pro. La etiqueta C depende de que su soporte se agrupe con Microsoft 365.
+ZEN-4622,test,SharePoint no accesible,D,Jose,2026-12-01,"El problema es de acceso a SharePoint. Si el sitio está en Microsoft 365, C encaja mejor. El ticket no indica el entorno."
+ZEN-5226,test,J:ZR-Muster: restaurar carpetas/archivos,B,Jose,2026-12-01,Solicita restaurar carpetas y archivos de la unidad J.
+ZEN-5254,test,Distribuidor de correo [SERVER]-SFO y [SERVER] M. [NAME],A,Jose,2026-12-01,El pedido gira en torno a un distribuidor de correo. A tendría sentido si la operación fuera sobre un grupo de Active Directory.
+ZEN-5332,test,Actualización del paquete Office,C,Jose,2026-12-01,La actualización se solicita para el paquete Microsoft Office.
+ZEN-5626,test,Añadir usuario a grupo de AD,A,Jose,2026-12-01,Pide añadir un usuario a un grupo de Active Directory.
+ZEN-5984,val,"Cancelación de usuario y accesos de [NAME]. Por favor, cancelar el usuario de [NAME] y crear el alias de correo para [NAME] (se adjunta autorización). ¡Gracias!",A,Jose,2026-12-01,La solicitud principal es cancelar al usuario. Crear un alias de correo es un pedido adicional.
+ZEN-6042,val,Instalacion de carpeta J en Red,B,Jose,2026-12-01,El recurso solicitado es una carpeta en la unidad de red J.
+ZEN-6258,test,Acceso a [COMPANY] interno,A,Jose,2026-12-01,Pide acceso a un recurso interno. No se identifica si el alta corresponde a la cuenta o al propio recurso.
+ZEN-6341,val,Creación de un nuevo grupo de distribución en [LOCATION],A,Jose,2026-12-01,Se pide crear un grupo de distribución. A es defendible si se administra en Active Directory. El ticket no identifica dónde se gestiona.
+ZEN-6576,val,"Configurar acceso para usar el grupo kes all users. Por favor, configurar para el buzón [EMAIL] el derecho a usar el grupo de distribución de correo all users de [COMPANY]. Remitir el ticket a BEAS. La solicitud está aprobada. [NAME]",A,Jose,2026-12-01,El permiso solicitado permite a un buzón usar un grupo de distribución de correo. El texto sustenta mejor la categoría C.
+ZEN-7480,test,Acceso a unidades compartidas de Aardevo,B,Jose,2026-12-01,La solicitud es acceder a las unidades compartidas de Aardevo.
+ZEN-7962,test,Acceso a igarage denegado,A,Jose,2026-12-01,El acceso a iGarage está denegado. Falta saber si el bloqueo afecta a la cuenta o a la aplicación.
+ZEN-8957,test,Power BI no consigue publicar,C,Jose,2026-12-01,El fallo ocurre al publicar desde Power BI. C es coherente si el soporte de esa herramienta se agrupa con Microsoft 365.
+ZEN-9128,test,Necesitamos que [NAME] se conecte a la unidad R,B,Jose,2026-12-01,Se pide conectar a otra persona con la unidad de red R.
+ZEN-9474,test,Instalación de Power BI,C,Jose,2026-12-01,Pide instalar Power BI. C encaja si el equipo atiende esta herramienta junto con Microsoft 365.
+ZEN-9554,val,Se necesitan privilegios de RDP,A,Jose,2026-12-01,Solicita privilegios para usar el Escritorio remoto de Windows.
+ZEN-10095,val,Citrix Receiver tarda mucho en abrirse,D,Jose,2026-12-01,"El problema es la demora al abrir Citrix Receiver, la aplicación cliente."
+ZEN-10249,test,SIN ACCESO A [LOCATION] GRUPO J,B,Jose,2026-12-01,La referencia a J sugiere un recurso compartido. Falta confirmar si «grupo J» se refiere a una unidad o a un grupo de usuarios.
+ZEN-10474,test,Cambio de un carácter en el nombre principal de usuario,A,Jose,2026-12-01,"Solicita corregir un carácter del nombre principal de usuario, un identificador de cuenta."
+ZEN-10791,test,Puesta en marcha de Crop Manager - sin acceso interno,B,Jose,2026-12-01,El fallo de acceso ocurre en Crop Manager. El texto no identifica una carpeta o unidad compartida que sustente B.
+ZEN-11092,val,"Fallo al conectar con las unidades J:, U: y X:",B,Jose,2026-12-01,"El fallo de conexión afecta a tres unidades de red identificadas como J:, U: y X:."
+ZEN-11403,val,La sincronización de SharePoint no funciona,D,Jose,2026-12-01,"La incidencia es de sincronización de SharePoint. Si se trata de Microsoft 365, la categoría C tiene mejor encaje."
+ZEN-11462,test,Habilitar accesos a carpeta de Tesorería,B,Jose,2026-12-01,Solicita habilitar permisos de acceso a la carpeta de Tesorería.
+ZEN-11562,val,Solicito copia de respaldo del archivo,B,Jose,2026-12-01,"Pide recuperar una copia de respaldo de un archivo, tarea de recuperación de archivos."
+ZEN-14017,test,"Crear nuevo DG en [LOCATION] OU. Por favor, crear un nuevo grupo de distribución en el que pueda añadir y eliminar usuarios en AD. Debe llamarse [SERVER] y la dirección de correo debe ser la misma.",A,Jose,2026-12-01,Indica de forma explícita que el grupo se creará en una unidad organizativa y que sus usuarios se administrarán en Active Directory.
+ZEN-14256,test,Sin acceso al grupo J,B,Jose,2026-12-01,Se perdió el acceso a «grupo J». La categoría B depende de que ese nombre se refiera a un recurso compartido.
